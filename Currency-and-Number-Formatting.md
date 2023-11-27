@@ -19,9 +19,9 @@ currency:
   # if you are using multiple currencies, true will add only the first currency - false will split the different currencies and will account for weight if any is set
   add-single-currency: true
 ```
-See [config.yml](src/main/resources/config.yml) for the most updated options.
+See [config.yml](https://github.com/No-Not-Jaden/NotBounties/blob/8e95312d8304a4aadc095b984a92e3e416d3fb7f/src/main/resources/config.yml) for the most updated options.
 ## Prefix and Suffix
-The prefix and suffix will go before and after the currency in any text using it. Because of this feature, prefixes and suffixes do not need to be added in the [language.yml](src/main/resources/language.yml) file. These values allow you to use chat codes or hex in the form of &#ffffff.
+The prefix and suffix will go before and after the currency in any text using it. Because of this feature, prefixes and suffixes do not need to be added in the [language.yml](https://github.com/No-Not-Jaden/NotBounties/blob/8e95312d8304a4aadc095b984a92e3e416d3fb7f/src/main/resources/language.yml) file. These values allow you to use chat codes or hex in the form of &#ffffff.
 ```yaml
   # before the currency in all occurrences in language.yml
   prefix: '&f'
@@ -87,7 +87,7 @@ number-formatting:
     1000000000: B
     1000000000000: T
 ```
-See [config.yml](src/main/resources/config.yml) for the most updated options.
+See [config.yml](https://github.com/No-Not-Jaden/NotBounties/blob/8e95312d8304a4aadc095b984a92e3e416d3fb7f/src/main/resources/config.yml) for the most updated options.
 ## Format Locale
 Counties have different formats of displaying numbers with a thousands place and decimals. The default is set to the United States. Changing this to your format allows players to use that format when entering numbers and that format will be displayed in messages. To find your format, look at [this list](https://appmakers.dev/bcp-47-language-codes-list/).
 ```yaml
@@ -138,7 +138,7 @@ The bounty tax is a cost added on top of the bounty that the player must pay in 
 bounty-tax: 0.0
 ```
 ## Death Tax
-This is the same thing as [Bounty Tax](), but the player who died with a bounty must pay it.
+This is the same thing as [Bounty Tax](https://github.com/No-Not-Jaden/NotBounties/wiki/Currency-and-Number-Formatting#bounty-tax), but the player who died with a bounty must pay it.
 ```yaml
 # same as bounty-tax, except the player who dies has to pay this
 # ex: death-tax = 0.1, a bounty set for 100 would cost the player 10 when they die
