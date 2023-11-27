@@ -34,7 +34,7 @@ NotBounties will hook into vault automatically if it is installed. `override-vau
 ```
 ## Item as Currency
 By default, if Vault is not connected, diamonds are the currency of bounties. If Vault is connected and you want to use an item as currency, set `override-vault` to true.
-# Object
+### Object
 The object of the currency is the name of the [material](). This is the only thing you need to change to get the currency functioning.
 ```yaml
   object: 'DIAMOND'
