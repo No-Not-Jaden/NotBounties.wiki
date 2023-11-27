@@ -1,0 +1,157 @@
+# Currency
+## Quick Setup
+Run the command `/bounty currency` in-game to enter the quick setup.
+## Configuration Reference
+```yaml
+currency:
+  # Use the specified currency below over Vault if Vault is enabled
+  override-vault: false
+  # accepts a material or a placeholder
+  # if the currency is a material, the plugin will automatically take away the necessary amounts
+  object: 'DIAMOND'
+  # before the currency in all occurrences in language.yml
+  prefix: '&f'
+  suffix: '&b◆'
+  # only needed if you are using a placeholder, but will be called either way.
+  # {player} & {amount} or use a placeholder
+  remove-commands: [] # ['eco take {player} {amount}']
+  add-commands: [] # ['eco give {player} {amount}']
+  # if you are using multiple currencies, true will add only the first currency - false will split the different currencies and will account for weight if any is set
+  add-single-currency: true
+```
+See [config.yml](src/main/resources/config.yml) for the most updated options.
+## Prefix and Suffix
+The prefix and suffix will go before and after the currency in any text using it. Because of this feature, prefixes and suffixes do not need to be added in the [language.yml](src/main/resources/language.yml) file. These values allow you to use chat codes or hex in the form of &#ffffff.
+```yaml
+  # before the currency in all occurrences in language.yml
+  prefix: '&f'
+  suffix: '&b◆'
+```
+## [Vault](https://www.spigotmc.org/resources/vault.34315/)
+NotBounties will hook into vault automatically if it is installed. `override-vault` must be set to false otherwise `object` will be used as currency. If you are experiencing difficulties with connecting Vault, see Placeholder as Currency.
+```yaml
+  override-vault: false
+```
+## Item as Currency
+By default, if Vault is not connected, diamonds are the currency of bounties. If Vault is connected and you want to use an item as currency, set `override-vault` to true.
+# Object
+The object of the currency is the name of the [material](). This is the only thing you need to change to get the currency functioning.
+```yaml
+  object: 'DIAMOND'
+```
+## Placeholder as Currency
+Placeholders can be used as currency if NotBounties doesn't hook into your currency plugin. Using a placeholder required [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) to be installed.
+### Object
+The object of the currency is the placeholder in single quotes including the % on either side.
+```yaml
+  object: '%vault_eco_balance%'
+```
+### Remove and Add Commands
+In order for a placeholder as currency to work correctly, remove and add commands must be defined to transact the currency. You can list multiple commands in a list, or use a single one. Replace the player name with {player} and the amount with {amount}
+```yaml
+  # {player} & {amount} or use a placeholder
+  remove-commands: ['eco take {player} {amount}']
+  add-commands: ['eco give {player} {amount}']
+```
+The same thing can be written as
+```yaml
+  # {player} & {amount} or use a placeholder
+  remove-commands: 
+    - 'eco take {player} {amount}'
+  add-commands: 
+    - 'eco give {player} {amount}'
+```
+## Multiple Currencies
+The last currency option `add-single-currency` is related to using multiple currencies. See Multiple Currencies (WIP)
+
+***
+
+# Number Formatting
+## Configuration Reference
+```yaml
+# formatting of large numbers
+number-formatting:
+  # Same as EssentialsX config
+  # For 1.234,50 use de-DE
+  # For 1,234.50 use en-US
+  # For 1'234,50 use fr-ch
+  format-locale: en-US
+  # pattern for currency to be displayed - symbols are only placeholders, if you want to change the symbols, change format-locale
+  pattern: '#,###.##'
+  use-divisions: true
+  # makes the number smaller and adds a suffix ex: 1000 = 1K | 1234 = 1.23K | 5467900 = 5.47M
+  divisions:
+    # the division and suffix
+    1000: K
+    1000000: M
+    1000000000: B
+    1000000000000: T
+```
+See [config.yml](src/main/resources/config.yml) for the most updated options.
+## Format Locale
+Counties have different formats of displaying numbers with a thousands place and decimals. The default is set to the United States. Changing this to your format allows players to use that format when entering numbers and that format will be displayed in messages. To find your format, look at [this list](https://appmakers.dev/bcp-47-language-codes-list/).
+```yaml
+  # For 1.234,50 use de-DE
+  # For 1,234.50 use en-US
+  # For 1'234,50 use fr-ch
+  format-locale: en-US
+```
+## Pattern
+The pattern represents how the *digits* get displayed. Use `,` to separate the thousands place and `.` to separate the decimals. These symbols must be used. To change the currency symbols in-game, change the format locale. You can use this to change the amount of decimals or remove the thousands seperator all together. For more information on what each symbol does, look at [this guide](https://cldr.unicode.org/translation/number-currency-formats/number-and-currency-patterns).
+```yaml
+  pattern: '#,###.##'
+```
+## Divisions
+Divisions reduce the size of large numbers. Instead of 6,223,566,874.23 being displayed, 6.22B would be displayed with the default config. This feature is enabled by default. To disable it, change the `use-divisions` option to false. The amount of decimals shown can be changed by modifying the pattern described above. To customize the divisions, the format is `(number representation): (text representation)`. 
+```yaml
+  use-divisions: true
+  # makes the number smaller and adds a suffix ex: 1000 = 1K | 1234 = 1.23K | 5467900 = 5.47M
+  divisions:
+    # the division and suffix
+    1000: K
+    1000000: M
+    1000000000: B
+    1000000000000: T
+```
+
+***
+
+# Other Currency Related Options
+## Minimum Bounty
+This value is the lowest amount of currency that must be spent in order for a bounty to be set. Decimals can be used.
+```yaml
+# minimum amount of currency a bounty can be
+minimum-bounty: 1
+```
+## Minimum Broadcast
+This value is the lowest amount of currency that must be spent in order for the bounty to get broadcasted to other players. The players who are affected by the bounty will still get a message.
+```yaml
+# minimum amount of currency that will broadcast bounties
+minimum-broadcast: 50
+```
+## Bounty Tax
+The bounty tax is a cost added on top of the bounty that the player must pay in order to set their bounty. A bounty tax of 0.75 would mean that the player would have to pay the price of the bounty + 75% of the price. Ex: A bounty for 100 currency would cost 175 currency to be set.
+```yaml
+# percent extra they have to pay to set a bounty - uses a DECIMAL
+# ex: bounty-tax = 0.25, a bounty set for 100 would cost 125 to be placed
+# use this if players are setting too many bounties
+bounty-tax: 0.0
+```
+## Death Tax
+This is the same thing as [Bounty Tax](), but the player who died with a bounty must pay it.
+```yaml
+# same as bounty-tax, except the player who dies has to pay this
+# ex: death-tax = 0.1, a bounty set for 100 would cost the player 10 when they die
+# players cannot go into debt
+death-tax: 0.0
+```
+## Buying Your Own Bounty
+Enabled by default, players can buy their own bounties at an extra price. The price will be multiplied by `cost-multiply` for the player to buy their own bounty. The permission node associated with this is `notbounties.buyown` and is given to players by default.
+```yaml
+buy-own-bounties:
+  enabled: true
+  # bounty set for $100 would have to be bought for $125
+  cost-multiply: 1.25
+```
+## Immunity
+There are 4 types of immunity. See [Immunity]() (WIP)
