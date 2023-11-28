@@ -43,6 +43,8 @@ With this option true, only the first currency listed will be given to the playe
 With this option false, the currency will be given in a ratio of the weights. You will receive more of the currencies with higher weights than ones with lower ones. 
 ## Descending (Coming Soon)
 This option will give the player the currency with the highest weight first, then lower weights until the proper amount is met. With the [Currency Weights](https://github.com/No-Not-Jaden/NotBounties/wiki/Multiple-Currencies#currency-weights) example, a bounty of 100 will reward the player with 11 diamond blocks and 1 diamond.
+# Example
+See [multi-currency-example.yml](https://github.com/No-Not-Jaden/NotBounties/blob/e900e3ff78af446cb51c99ddfe08c9f526af3275/src/main/resources/multi-currency-example.yml) for another example.
 
 ***
 
