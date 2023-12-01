@@ -37,15 +37,26 @@ Weights decide which currencies will be used first. Weights are optional, and wi
 ```
 # Add Single Currency Option
 The `add-single-currency` config option allows you to choose if you want only one currency rewarded or multiple.
-## True
-With this option true, only the first currency listed will be given to the player. Make sure that the first currency has the lowest value or the rewards may not be accurate.
-## False
-With this option false, the currency will be given in a ratio of the weights. You will receive more of the currencies with higher weights than ones with lower ones. 
-## Descending (Coming Soon)
+```yaml
+  # descending - currency will be given in descending order of weights
+  # first - only the first currency in the object list will be given
+  # ratio - a ratio of the currencies with their weights will be given
+  add-single-currency: descending
+```
+## First
+With this option set to 'first', only the first currency listed will be given to the player. Make sure that the first currency has the lowest value or the rewards may not be accurate.
+## Ratio
+With this option set to 'ratio', the currency will be given in a ratio of the weights. You will receive more of the currencies with higher weights than ones with lower ones. 
+## Descending
 This option will give the player the currency with the highest weight first, then lower weights until the proper amount is met. With the [Currency Weights](https://github.com/No-Not-Jaden/NotBounties/wiki/Multiple-Currencies#currency-weights) example, a bounty of 100 will reward the player with 11 diamond blocks and 1 diamond.
-# Example
-See [multi-currency-example.yml](https://github.com/No-Not-Jaden/NotBounties/blob/e900e3ff78af446cb51c99ddfe08c9f526af3275/src/main/resources/multi-currency-example.yml) for another example.
+# Custom Model Data
+You can specify currency items to need custom model data for them to be used. This is an example of specifying the custom model data 54321
+```yaml
+  object:
+    - 'PAPER<54321>'
+```
 
 ***
 
-(TODO: Add a descending add option & refunding overspent currency & Custom Model Data)
+# Example
+See [multi-currency-example.yml](https://github.com/No-Not-Jaden/NotBounties/blob/e900e3ff78af446cb51c99ddfe08c9f526af3275/src/main/resources/multi-currency-example.yml) for another example.
