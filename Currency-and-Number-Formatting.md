@@ -154,4 +154,4 @@ buy-own-bounties:
   cost-multiply: 1.25
 ```
 ## Immunity
-There are 4 types of immunity. See [Immunity]() (WIP)
+There are 4 types of immunity. See [Immunity](https://github.com/No-Not-Jaden/NotBounties/wiki/Immunity)
