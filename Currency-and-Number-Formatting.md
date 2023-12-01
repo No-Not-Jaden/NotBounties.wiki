@@ -62,7 +62,7 @@ The same thing can be written as
     - 'eco give {player} {amount}'
 ```
 ## Multiple Currencies
-The last currency option `add-single-currency` is related to using multiple currencies. See Multiple Currencies (WIP)
+The last currency option `add-single-currency` is related to using multiple currencies. See [Multiple Currencies](https://github.com/No-Not-Jaden/NotBounties/wiki/Multiple-Currencies) for more information.
 
 ***
 
