@@ -97,7 +97,7 @@ Counties have different formats of displaying numbers with a thousands place and
   format-locale: en-US
 ```
 ## Pattern
-The pattern represents how the *digits* get displayed. Use `,` to separate the thousands place and `.` to separate the decimals. These symbols must be used. To change the currency symbols in-game, change the format locale. You can use this to change the amount of decimals or remove the thousands seperator all together. For more information on what each symbol does, look at [this guide](https://cldr.unicode.org/translation/number-currency-formats/number-and-currency-patterns).
+The pattern represents how the *digits* get displayed. Use `,` to separate the thousands place and `.` to separate the decimals. These symbols must be used. To change the currency symbols in-game, change the format locale. You can use this to change the amount of decimals or remove the thousands separator all together. For more information on what each symbol does, look at [this guide](https://cldr.unicode.org/translation/number-currency-formats/number-and-currency-patterns).
 ```yaml
   pattern: '#,###.##'
 ```
@@ -124,7 +124,7 @@ This value is the lowest amount of currency that must be spent in order for a bo
 minimum-bounty: 1
 ```
 ## Minimum Broadcast
-This value is the lowest amount of currency that must be spent in order for the bounty to get broadcasted to other players. The players who are affected by the bounty will still get a message.
+This value is the lowest amount of currency that must be spent in order for the bounty to be broadcast to other players. The players who are affected by the bounty will still get a message.
 ```yaml
 # minimum amount of currency that will broadcast bounties
 minimum-broadcast: 50
@@ -153,5 +153,10 @@ buy-own-bounties:
   # bounty set for $100 would have to be bought for $125
   cost-multiply: 1.25
 ```
-## Immunity
-There are 4 types of immunity. See [Immunity](https://github.com/No-Not-Jaden/NotBounties/wiki/Immunity)
+
+***
+
+## Related Pages
+### [Immunity](https://github.com/No-Not-Jaden/NotBounties/wiki/Immunity)
+### [Multiple Currencies](https://github.com/No-Not-Jaden/NotBounties/wiki/Multiple-Currencies)
+### [config.yml](https://github.com/No-Not-Jaden/NotBounties/blob/8e95312d8304a4aadc095b984a92e3e416d3fb7f/src/main/resources/config.yml)
