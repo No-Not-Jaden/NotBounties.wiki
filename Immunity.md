@@ -39,3 +39,9 @@ immunity:
   # in SECONDS how long before a player can set a bounty on a player that was just killed with a bounty
   grace-period: 10
 ```
+
+***
+
+# Related Pages
+## [Currency and Number Formatting](https://github.com/No-Not-Jaden/NotBounties/wiki/Currency-and-Number-Formatting)
+## [config.yml](https://github.com/No-Not-Jaden/NotBounties/blob/master/src/main/resources/config.yml)
