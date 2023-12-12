@@ -72,3 +72,4 @@ When a player dies with a bounty, the poster doesn't get deleted. Instead, the "
 
 # Related Pages
 ## [Bounty Board](https://github.com/No-Not-Jaden/NotBounties/wiki/Bounty-Board)
+## [config.yml](https://github.com/No-Not-Jaden/NotBounties/blob/master/src/main/resources/config.yml)
