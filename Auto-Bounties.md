@@ -1,0 +1,41 @@
+To increase the excitement on your server, there are 2 ways bounties can be placed on a player without any money being spent.
+# Murder Bounties
+Bounties can be set on another player for murder. All of these configuration options are located in the `murder-bounty` configuration section.
+## Player Cooldown
+The `player-cooldown` option stops players from abusing murder bounties. Here you can define how many seconds between bounties set on any specific player for murder. If you have a very competitive economy, I would suggest increasing this.
+```yaml
+  player-cooldown: 360
+```
+## Bounty Increase
+The amount of currency that is set on a player every time they murder someone can be changed with the `bounty-increase` option. If you don't want the murder bounties to be broadcasted in chat, consider raising `minimum-broadcast` near the top of the [config.yml](https://github.com/No-Not-Jaden/NotBounties/blob/master/src/main/resources/config.yml).
+```yaml
+  bounty-increase: 10
+```
+## Exclude Claiming
+The `exclude-claiming` option controls whether murder bounties will be placed on players claiming other bounties. 
+```yaml
+  exclude-claiming: true
+```
+# Random Bounties
+Random bounties can be set on players every so often. All of these configuration options are located in the `random-bounties` configuration section.
+## Min & Max Time
+The `min-time` and `max-time` control the minimum and maximum times that random bounties can be set. A random bounty can be set any time between the minimum time and the maximum time. These are both in seconds. There are 86400 seconds in a day. A minimum time set for 43200 and a maximum time set for 86400 seconds will set a bounty between 12-24 hours after the last random bounty was set.
+```yaml
+  # minimum seconds between next random bounty - 0 to disable
+  min-time: 0 # 86400 seconds in a day
+  # maximum seconds between next random bounty
+  max-time: 0
+```
+## Min & Max Price
+Similarly to [Min & Max Time](), `min-price` and `max-price` control the minimum and maximum prices that random bounties will be set for. A random number between the min and max will be chosen for the random bounty to be set.
+```yaml
+  # minimum bounty price
+  min-price: 10
+  # maximum bounty price
+  max-price: 100
+```
+# Server Name
+The name of the server when setting bounties can be changed with the `console-bounty-name` option. Any bounties set by the console, a random bounty, or a murder bounty will have the setter as this name.
+```yaml
+  console-bounty-name: Sheriff
+```
