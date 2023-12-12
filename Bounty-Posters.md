@@ -67,3 +67,8 @@ The default font is Simsun-ExtB. If you want to change the font of the name line
 When a player dies with a bounty, the poster doesn't get deleted. Instead, the "dead bounty.png" image is overlayed on top. This file is located in the posters folder and has dimensions of 72x72 pixels. Replace this file to change the overlay.
 
 ![Dead Bounty Overlay](https://github.com/No-Not-Jaden/NotBounties/blob/master/src/main/resources/posters/dead%20bounty.png?raw=true)
+
+***
+
+# Related Pages
+## [Bounty Board](https://github.com/No-Not-Jaden/NotBounties/wiki/Bounty-Board)
