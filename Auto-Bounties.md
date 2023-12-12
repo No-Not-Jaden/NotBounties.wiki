@@ -27,7 +27,7 @@ The `min-time` and `max-time` control the minimum and maximum times that random 
   max-time: 0
 ```
 ## Min & Max Price
-Similarly to [Min & Max Time](), `min-price` and `max-price` control the minimum and maximum prices that random bounties will be set for. A random number between the min and max will be chosen for the random bounty to be set.
+Similarly to [Min & Max Time](https://github.com/No-Not-Jaden/NotBounties/wiki/Auto-Bounties#min--max-time), `min-price` and `max-price` control the minimum and maximum prices that random bounties will be set for. A random number between the min and max will be chosen for the random bounty to be set.
 ```yaml
   # minimum bounty price
   min-price: 10
