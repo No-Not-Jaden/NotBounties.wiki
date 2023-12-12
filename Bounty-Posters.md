@@ -4,7 +4,7 @@ Bounty posters are custom maps that show a player's skin and their bounty
 Admins can obtain bounty posters with the command `/bounty poster (player)` or `/bounty poster (player) (receiver)` to give someone else a poster. This will generate a map with the player's face on it and their bounty. 
 # Customization
 ## Configuration
-All of these settings are in the `bounty-poster` configuration section in [config.yml](https://github.com/No-Not-Jaden/NotBounties/blob/2fb76f676bc626903e64eaed24fdc3b48d39be3f/src/main/resources/config.yml).
+All of these settings are in the `bounty-poster` configuration section in [config.yml](https://github.com/No-Not-Jaden/NotBounties/blob/master/src/main/resources/config.yml).
 ### Let Players Have Access to the Poster Command
 I don't recommend this on public servers because allowing players to get free items with only a command can get messy. The setting that controls this feature is `give-own`. By default it is false, but setting it to true will allow players to have access to the `/bounty poster (player)` command to give themselves a bounty poster. 
 ```yaml
