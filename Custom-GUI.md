@@ -67,7 +67,7 @@ The `head-lore` option refers to the lore of the player head items in the GUI. T
     - '&7<&m                        &7>'
 ```
 ## Layout
-The `layout` option is where all of the custom items are used. For each new custom item, add a new section. The example uses numbers, but any text can be used. Under this, add 2 new options called `item` and `slot`. The item is the identifier for the custom item, and the slot corresponds to the position in the GUI. For a more detailed explanation, look at [Using Custom Items]().
+The `layout` option is where all of the custom items are used. For each new custom item, add a new section. The example uses numbers, but any text can be used. Under this, add 2 new options called `item` and `slot`. The item is the identifier for the custom item, and the slot corresponds to the position in the GUI. For a more detailed explanation, look at [Using Custom Items](https://github.com/No-Not-Jaden/NotBounties/wiki/Custom-GUI#using-custom-items).
 
 ***
 
@@ -164,7 +164,7 @@ Here is an example of the `set-whitelist` GUI's layout
 # Creating a New Custom GUI
 To create a new GUI, create a new configuration section in the gui.yml file. You can name this anything. The name of it will be used to open it. You can include any of the GUI options that are present in other GUIs. 
 ## Opening the Custom GUI
-The only way to get to a custom GUI is with a custom item in a default GUI. This custom item must have the command: `[gui] <GUI Identifier>`. The identifier is the name of the configuration section you created at the start. Put this custom item in one of the default GUI's layouts. Now when you click the custom item, it will bring you to your custom GUI. If you need help creating a custom item or adding a custom item to a layout, see [Creating Custom Items]() or [Using Custom Items]().
+The only way to get to a custom GUI is with a custom item in a default GUI. This custom item must have the command: `[gui] <GUI Identifier>`. The identifier is the name of the configuration section you created at the start. Put this custom item in one of the default GUI's layouts. Now when you click the custom item, it will bring you to your custom GUI. If you need help creating a custom item or adding a custom item to a layout, see [Creating Custom Items](https://github.com/No-Not-Jaden/NotBounties/wiki/Custom-GUI#creating-custom-items) or [Using Custom Items](https://github.com/No-Not-Jaden/NotBounties/wiki/Custom-GUI#using-custom-items).
 
 ***
 
