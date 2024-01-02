@@ -33,6 +33,18 @@ This is a very brief overview. If you have any questions, reach out to the devel
 ## Events
 - BountySetEvent
 - BountyClaimEvent
+```java
+// example of using the BountyClaimEvent to stop a bounty from being claimed
+@EventHandler
+public void onBountyClaim(BountyClaimEvent event) {
+    if (event.getBounty().getName().equals("Not_Jaden")) {
+        Bukkit.broadcastMessage("Bounties cannot be claimed on Not_Jaden");
+        event.setCancelled(true);
+        return;
+    }
+    Bukkit.broadcastMessage(event.getKiller().getName() + " Claimed the bounty on " + event.getBounty().getName());
+}
+```
 ## Bounties
 Use the [BountyManager](https://github.com/No-Not-Jaden/NotBounties/blob/master/src/main/java/me/jadenp/notbounties/api/BountyManager.java) class to get current bounties or add new ones.
 ```java
