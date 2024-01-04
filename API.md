@@ -98,8 +98,8 @@ double claimableBountyValue = bounty.getTotalBounty(anotherPlayer);
 ## Formatting Numbers
 To format numbers with NotBounties's number formatter, use the [NumberFormatting](https://github.com/No-Not-Jaden/NotBounties/blob/master/src/main/java/me/jadenp/notbounties/utils/NumberFormatting.java) class.
 ```java
-// formatting a number
-String formattedNumber = NumberFormatting.formatNumber(869405967879);
+// formatting a number -> 8.69B with the default config
+String formattedNumber = NumberFormatting.formatNumber(8694059678);
 // adding the currency prefix and suffix around a formatted number
 String totalBounty = NumberFormatting.currencyPrefix + NumberFormatting.formatNumber(bounty.getTotalBounty()) + NumberFormatting.currencySuffix;
 ```
