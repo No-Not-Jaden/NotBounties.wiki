@@ -1,5 +1,5 @@
 # Dependency
-Replace `version` with the most recent release
+Replace `version` with the most recent [release](https://github.com/No-Not-Jaden/NotBounties/releases)
 ## Maven
 ```xml
 <repository>
