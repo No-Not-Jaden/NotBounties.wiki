@@ -1,18 +1,91 @@
 # How to Stop Players from Abusing Bounties
 There are a couple of ways players will abuse the bounty system. Spending too much money on bounties, claiming friends' bounties, and bullying specific players with repeated bounties.
 ## Spending too much Money
-If players are spending too much money on bounties, the most sure way to reduce this is to increase the `bounty-tax` option. This will proportionally increase the amount of money required to set a bounty. If you have too many different bounties on your server, consider setting the `bounty-expire` option. Bounties will begin to expire after a certain amount of real days. Players will get their money back if the bounty expires.
+If players are spending too much money on bounties, the most sure way to reduce this is to increase the `bounty-tax` option. This will proportionally increase the amount of money required to set a bounty.
 ```yaml
 # percent extra they have to pay to set a bounty - uses a DECIMAL
 # ex: bounty-tax = 0.25, a bounty set for 100 would cost 125 to be placed
 # use this if players are setting too many bounties
 bounty-tax: 0.0
-
+```
+ If you have too many different bounties on your server, consider setting the `bounty-expire` option. Bounties will begin to expire after a certain amount of real days. Players will get their money back if the bounty expires.
+```yaml
 # how many real days until bounties expire | -1 to disable
 bounty-expire: -1
 ```
 ## Claiming Friends' Bounties
+This is most likely your biggest problem. Players will allow their friends to claim their bounties to get the rewards. The most common way to prevent this is to add penalties when you die with a bounty. The `death-tax` option is similar to the `bounty-tax` option except the player who dies gets taxed when they die. This is paid at the time of death. The downside of this is that depending on what you use for currency, the player may end up having negative currency or not paying the whole tax if they don't have the required amount.
+```yaml
+# same as bounty-tax, except the player who dies has to pay this
+# ex: death-tax = 0.1, a bounty set for 100 would cost the player 10 when they die
+# players cannot go into debt
+death-tax: 0.0
+```
+Another way to punish players dying with bounties is to use the `bounty-claim-commands` option. There is a wide variety of actions you can use with this option. Take a look at the [Bounty Claim Commands]() page for more information on how to use this option. Here is an example of how you can use this. The downside of this option is that it can cause negative experiences when players get punished.
+```yaml
+bounty-claim-commands:
+  - '<respawn>' # auto respawn so the effect will work
+  - '>(10) <(100) minecraft:effect give {player} slowness 600 1 true` # 10-100
+  - '>(99.99) <(500) jail {player} 30m' # 100-500
+  - '>(499.99) <(1000) jail {player} 1h Your bounty was claimed by {killer}!' # 500-1000
+  - '>(999.99) <(2000) tempban {player} 1h Your bounty was claimed by {killer}!' # 1000-2000
+  - '>(1999.99) <(5000) tempban {player} 3h Your bounty was claimed by {killer}!' # 2000-5000
+  - '>(4999.99) tempban {player} 6h Your bounty was claimed by {killer}!' # >5000
+```
+The final way to prevent claiming friends' bounties is to deny claiming when players are on the same team. NotBounties can check for teams in a few ways.
+1. TownyAdvanced hook to check if players are in the same town, nation, or are in allied nations
+2. BetterTeams hook to check if players are on the same team or allied with another team
+3. PlaceholderAPI hook to check if players have the same placeholder value - This will allow plugins that NotBounties doesn't hook into to check the team
+4. Minecraft Scoreboard Teams checking
+Feel free to suggest additional plugins for NotBounties to hook into in the [discord](https://discord.gg/zEsUzwYEx7). The downside of this option is that most of the time players can bypass this restriction by leaving the team and rejoining after the bounty has been claimed.
+```yaml
+# allow players on the same team claim each-other's bounties
+teams:
+  # claim if on the same scoreboard team
+  # some plugins use scoreboard teams, so disabling this may break claiming bounties
+  scoreboard-claim: true
+  # players with the same placeholder result will not be able to claim each other's bounties (Must have PlaceholderAPI installed)
+  # ex: '%luckperms_prefix%' would prevent anyone with the same prefix from killing each other
+  placeholder: ''
+  # <===> BetterTeams <===>
+  # claim if on the same BetterTeams team (Must have BetterTeams installed)
+  bt-claim: false
+  # claim if allied with each other's BetterTeams team
+  bt-allies: false
+  # <===> TownyAdvanced <===>
+  # claim if in the same nation
+  towny-nation: false
+  # claim if in the same town
+  towny-town: false
+  # claim if nations are allied
+  towny-allies: false
+```
 ## Bullying Specific Players
-max-setters
+Bullying specific players is hard to mitigate, and the easiest solution is to have a good moderation team. NotBounties can help prevent bullying with bounties with a few config options. First, the 'grace-period' option under the 'immunity' configuration section allows a grace period to be set after a bounty has been claimed. Increasing this will prevent someone from claiming too many bounties on the same person.
+```yaml
+immunity:
+  # in SECONDS how long before a player can set a bounty on a player that was just killed with a bounty
+  grace-period: 10
+```
+Second, the `pvp-restrictions` option will prevent players without bounties from PVPing in certain worlds. This will require players to spend money on a bounty before they can hurt anyone. 
+```yaml
+# restrict PVP
+pvp-restrictions:
+  # worlds to restrict PVP
+  worlds:
+    - pvp_restriction_world
+  # pvp rules
+  # 1 - players can only damage other players with bounties
+  # 2 - players can damage other players with bounties and those players can fight back
+  # 3 - players can damage other players with bounties and players with bounties can damage anyone
+  rule: 2
+  # if rule is set to 2 - the time in seconds that players with bounties can fight back after taking damage from another player
+  pvp-time: 60
+```
+Third, the `max-setters` option limits the amount of people who can set a bounty on a single person. This is useful if multiple people are ganging up on a single person. The downside to this option is that players can bypass this by sending currency to a single person to set a bounty, and this option limits the usage of bounties.
+```yaml
+# limit bounties to a max number of setters - other players can't set a bounty on a player if the maximum has been hit - (-1) to disable
+max-setters: -1
+```
 
 **WIP**
