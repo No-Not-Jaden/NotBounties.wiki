@@ -21,7 +21,7 @@ This is most likely your biggest problem. Players will allow their friends to cl
 # players cannot go into debt
 death-tax: 0.0
 ```
-Another way to punish players dying with bounties is to use the `bounty-claim-commands` option. There is a wide variety of actions you can use with this option. Take a look at the [Bounty Claim Commands]() page for more information on how to use this option. Here is an example of how you can use this. The downside of this option is that it can cause negative experiences when players get punished.
+Another way to punish players dying with bounties is to use the `bounty-claim-commands` option. There is a wide variety of actions you can use with this option. Take a look at the [Bounty Claim Commands](https://github.com/No-Not-Jaden/NotBounties/wiki/Bounty-Claim-Commands) page for more information on how to use this option. Here is an example of how you can use this. The downside of this option is that it can cause negative experiences when players get punished.
 ```yaml
 bounty-claim-commands:
   - '<respawn>' # auto respawn so the effect will work
