@@ -55,5 +55,5 @@ The `update-name` option controls how often the [`item-name`](https://github.com
 ***
 
 # Related Pages
-## [Bounty Posters](https://github.com/No-Not-Jaden/NotBounties/wiki/Bounty-Posters)
-## [config.yml](https://github.com/No-Not-Jaden/NotBounties/blob/master/src/main/resources/config.yml)
+* [Bounty Posters](https://github.com/No-Not-Jaden/NotBounties/wiki/Bounty-Posters)
+* [config.yml](https://github.com/No-Not-Jaden/NotBounties/blob/master/src/main/resources/config.yml)
