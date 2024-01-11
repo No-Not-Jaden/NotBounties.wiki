@@ -24,6 +24,21 @@ bounty-claim-commands:
   - '[player] bounty'
 ```
 # Conditional Commands
-Commands can check a couple of conditional values before executing
+Commands can check a couple of conditional values before executing. You can use none, one, or multiple in the same line.
+* **Bounty Amount** - Starting a command with `>(amount)` or `<(amount)` will check if the claimed bounty is greater than or less than the value before executing.
+* **Permission Nodes** - Starting a command with `@(player/killer)permission` or `!@(player/killer)permission` will check if the player or killer has or doesn't have a permission node before executing.
+```yaml
+bounty-claim-commands:
+  # This tempbans the player if they had a bounty claimed greater than or equal to 2500 currency
+  - '>(2499.99) tempban {player} 1h'
+  # This will check if the killer has the permission node notbounties.view and will message the person they killed
+  - '@(killer)notbounties.view [killer] msg {player} It wasn't personal.'
+  # This will auto-respawn the player if the bounty is between 10 and 100, and they have the permission node plugin.quick-respawn
+  - '>(10) <(100) @(player)plugin.quick-respawn <respawn>'
+```
 
-**WIP**
+***
+
+# Related Pages
+## [config.yml](https://github.com/No-Not-Jaden/NotBounties/blob/master/src/main/resources/config.yml)
+## [Bounty Abuse Preventative Measures](https://github.com/No-Not-Jaden/NotBounties/wiki/Bounty-Abuse-Preventative-Measures)
