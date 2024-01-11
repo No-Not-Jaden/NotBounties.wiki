@@ -40,5 +40,5 @@ bounty-claim-commands:
 ***
 
 # Related Pages
-## [config.yml](https://github.com/No-Not-Jaden/NotBounties/blob/master/src/main/resources/config.yml)
-## [Bounty Abuse Preventative Measures](https://github.com/No-Not-Jaden/NotBounties/wiki/Bounty-Abuse-Preventative-Measures)
+* [config.yml](https://github.com/No-Not-Jaden/NotBounties/blob/master/src/main/resources/config.yml)
+* [Bounty Abuse Preventative Measures](https://github.com/No-Not-Jaden/NotBounties/wiki/Bounty-Abuse-Preventative-Measures)
