@@ -157,6 +157,6 @@ buy-own-bounties:
 ***
 
 ## Related Pages
-### [Immunity](https://github.com/No-Not-Jaden/NotBounties/wiki/Immunity)
-### [Multiple Currencies](https://github.com/No-Not-Jaden/NotBounties/wiki/Multiple-Currencies)
-### [config.yml](https://github.com/No-Not-Jaden/NotBounties/blob/master/src/main/resources/config.yml)
+* [Immunity](https://github.com/No-Not-Jaden/NotBounties/wiki/Immunity)
+* [Multiple Currencies](https://github.com/No-Not-Jaden/NotBounties/wiki/Multiple-Currencies)
+* [config.yml](https://github.com/No-Not-Jaden/NotBounties/blob/master/src/main/resources/config.yml)
