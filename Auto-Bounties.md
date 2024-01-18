@@ -34,6 +34,33 @@ Similarly to [Min & Max Time](https://github.com/No-Not-Jaden/NotBounties/wiki/A
   # maximum bounty price
   max-price: 100
 ```
+# Timed Bounties
+Timed bounties are similar to random bounties but the random part is removed. After a specified amount of time has passed for a player, a bounty will be placed on them. The time to the next bounty is tracked per player.
+## Time
+`time` controls the number of seconds between each bounty. Set to 0 to disable timed bounties.
+```yaml
+  time: 0
+```
+## Bounty Increase
+`bounty-increase` is the amount the bounty will increase after every interval of time. 
+```yaml
+  bounty-increase: 10
+```
+## Max Bounty
+`max-bounty` allows you to set a maximum value for timed bounties. Bounties will not be set on players who already have a bounty above this value. Set to 0 to allow bounties to increase forever.
+```yaml
+  max-bounty: 0
+```
+## Reset on Death
+`reset-on-death` controls whether the timer will reset when the player dies. 
+```yaml
+  reset-on-death: true
+```
+## Offline Tracking
+`offline-tracking` controls whether the timer counts down while players are offline. Bounties will be set while the player is offline if this is enabled.
+```yaml
+  offline-tracking: false
+```
 # Server Name
 The name of the server when setting bounties can be changed with the `console-bounty-name` option. Any bounties set by the console, a random bounty, or a murder bounty will have the setter as this name.
 ```yaml
