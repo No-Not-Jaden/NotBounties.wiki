@@ -10,7 +10,7 @@ The `offset` option controls how far the tag is above the player's head. It is m
  offset: 0.4
 ```
 ## Text
-The `text` option controls what is displayed in the wanted tag. {level} will be replaced with the level text which can be read about [below](), and {amount} will be replaced with the bounty amount. PlaceholderAPI placeholders are welcome here too. 
+The `text` option controls what is displayed in the wanted tag. {level} will be replaced with the level text which can be read about [below](https://github.com/No-Not-Jaden/NotBounties/wiki/Wanted-Tags#level), and {amount} will be replaced with the bounty amount. PlaceholderAPI placeholders are welcome here too. 
 ```yaml
   text: '&f{level}&6&lWANTED&f: {amount}'
 ```
