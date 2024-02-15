@@ -1,4 +1,4 @@
-To increase the excitement on your server, there are 2 ways bounties can be placed on a player without any money being spent.
+To increase the excitement on your server, there are 3 ways bounties can be placed on a player without any money being spent.
 # Murder Bounties
 Bounties can be set on another player for murder. All of these configuration options are located in the `murder-bounty` configuration section.
 ## Player Cooldown
