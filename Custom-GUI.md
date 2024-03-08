@@ -102,19 +102,7 @@ custom-items:
     commands:
       - 'say This stone was clicked by {player}!'
 ```
-There are additional actions that can be used in the commands
-* [close] to close GUI
-* [p] (command) to send as the player
-* [next] <x> goes to the next x amount of pages or next page if x is empty
-* [back] <x> goes to the last x amount of pages or last page if x is empty
-* [gui] (gui name) (page) (leaderboard/offline) opens a new gui - only gui name is required, ex: [gui] bounty-gui | [gui] leaderboard 1 kills | [gui] set-bounty 1 offline
-* [offline] toggles offline players to the set-bounty GUI and the set-whitelist GUI
-* using [sound] (SOUND_ID) <VOLUME> <PITCH> will play a sound for the player
-* The volume and pitch are optional. Sound IDs can be found here: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html
-* adding @{permission} at the beginning will check for a permission before executing the command. !@ will check if they don't have permission. ex: '@notbounties.admin [next]' will only go to the next page if the player clicking the item has notbounties.admin. ex2:'!@essentials.fly [p] top' will run the command /top as the player if the player doesn't have essentials.fly
-* {player} will be replaced with the name of the player who clicked
-* {slot<x>} will be replaced with the name of the owner of the skull in that slot, or if there is no skull, it will be replaced with the item name
-Using [gui] is the only way to open a custom gui not included in the default ones created in this file.
+There are additional actions that can be used in the commands. See [Action Commands](https://github.com/No-Not-Jaden/NotBounties/wiki/Action-Commands) for more information on these actions.
 ## Custom Head
 Custom heads can be used in custom items. The data for the custom head will be in the material with the format: `material: player_head <data>`. This data can either be a [HeadDataBase](https://www.spigotmc.org/resources/head-database.14280/) ID if HDB is installed, or base64 can be used.
 
@@ -169,4 +157,5 @@ The only way to get to a custom GUI is with a custom item in a default GUI. This
 ***
 
 # Related Pages
-##[gui.yml](https://github.com/No-Not-Jaden/NotBounties/blob/master/src/main/resources/gui.yml)
+* [gui.yml](https://github.com/No-Not-Jaden/NotBounties/blob/master/src/main/resources/gui.yml)
+* [Action Commands](https://github.com/No-Not-Jaden/NotBounties/wiki/Action-Commands)
