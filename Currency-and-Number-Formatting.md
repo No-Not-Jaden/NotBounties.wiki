@@ -16,8 +16,18 @@ currency:
   # {player} & {amount} or use a placeholder
   remove-commands: [] # ['eco take {player} {amount}']
   add-commands: [] # ['eco give {player} {amount}']
-  # if you are using multiple currencies, true will add only the first currency - false will split the different currencies and will account for weight if any is set
-  add-single-currency: true
+  # if you are using multiple currencies
+  # descending - currency will be given in descending order of weights
+  # first - only the first currency in the object list will be given
+  # ratio - a ratio of the currencies with their weights will be given
+  # bimodal - add the first currency, remove the second
+  add-single-currency: descending
+  # this option will change how involved NotBounties will be with currency transactions
+  # AUTOMATIC - NotBounties will do all the currency transactions
+  # PARTIAL - NotBounties will only do the currency transactions for auto-bounties
+  # MANUAL - NotBounties will not do any currency transactions, but will run the remove and add commands
+  # I suggest pairing this up with the redeem-reward-later option for a voucher of proof
+  manual-economy: AUTOMATIC
 ```
 See [config.yml](https://github.com/No-Not-Jaden/NotBounties/blob/master/src/main/resources/config.yml) for the most updated options.
 ## Prefix and Suffix
@@ -61,8 +71,21 @@ The same thing can be written as
   add-commands: 
     - 'eco give {player} {amount}'
 ```
+## Manual Economy
+The `manual-economy` option controls how much NotBounties interacts with your economy. There are 3 options to choose from
+* AUTOMATIC - All currency transactions relating to bounties will be handled by NotBounties
+* PARTIAL - NotBounties will only handle currency transactions for auto-bounties
+* MANUAL - NotBounties will not handle any currency transactions
+```yaml
+  # this option will change how involved NotBounties will be with currency transactions
+  # AUTOMATIC - NotBounties will do all the currency transactions
+  # PARTIAL - NotBounties will only do the currency transactions for auto-bounties
+  # MANUAL - NotBounties will not do any currency transactions, but will run the remove and add commands
+  # I suggest pairing this up with the redeem-reward-later option for a voucher of proof
+  manual-economy: AUTOMATIC
+```
 ## Multiple Currencies
-The last currency option `add-single-currency` is related to using multiple currencies. See [Multiple Currencies](https://github.com/No-Not-Jaden/NotBounties/wiki/Multiple-Currencies) for more information.
+The currency option `add-single-currency` is related to using multiple currencies. See [Multiple Currencies](https://github.com/No-Not-Jaden/NotBounties/wiki/Multiple-Currencies) for more information.
 
 ***
 
