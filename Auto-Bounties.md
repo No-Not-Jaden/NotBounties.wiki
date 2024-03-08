@@ -1,4 +1,10 @@
-To increase the excitement on your server, there are 3 ways bounties can be placed on a player without any money being spent.
+To increase the excitement on your server, there are 3 ways bounties can be placed on a player without any money being spent: Murder Bounties, Random Bounties, and Timed Bounties. Because these bounties are from another nature than regular bounties, there is an additional `expire-time` option that can override the regular expire time.
+```yaml
+  # number of days until auto bounties expire
+  # overrides the bounty-expire value unless it is set to -1
+  # -2 will disable do matter the value of bounty-expire
+  expire-time: -1
+```
 # Murder Bounties
 Bounties can be set on another player for murder. All of these configuration options are located in the `murder-bounty` configuration section.
 ## Player Cooldown
