@@ -2,7 +2,7 @@ To increase the excitement on your server, there are 3 ways bounties can be plac
 ```yaml
   # number of days until auto bounties expire
   # overrides the bounty-expire value unless it is set to -1
-  # -2 will disable do matter the value of bounty-expire
+  # -2 will disable no matter the value of bounty-expire
   expire-time: -1
 ```
 # Murder Bounties
