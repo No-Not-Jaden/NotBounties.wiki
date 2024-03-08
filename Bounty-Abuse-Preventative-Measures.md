@@ -97,4 +97,7 @@ Third, the `max-setters` option limits the amount of people who can set a bounty
 max-setters: -1
 ```
 
-**WIP**
+***
+
+# Related Pages
+* [Action Commands](https://github.com/No-Not-Jaden/NotBounties/wiki/Action-Commands)
