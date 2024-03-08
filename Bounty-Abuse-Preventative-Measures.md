@@ -8,10 +8,19 @@ If players are spending too much money on bounties, the most sure way to reduce 
 # use this if players are setting too many bounties
 bounty-tax: 0.0
 ```
- If you have too many different bounties on your server, consider setting the `bounty-expire` option. Bounties will begin to expire after a certain amount of real days. Players will get their money back if the bounty expires.
+ If you have too many different bounties on your server, consider looking into the `bounty-expire` configuration section. The `time` option will cause bounties to expire after a certain amount of real days. If `offline-tracking` is false, the player with the bounty has to spend the time online. After the bounty expires, the money (minus tax) goes back to the player who set it unless `reward-receiver` is set to true, then the money is given to the player with the bounty.
 ```yaml
-# how many real days until bounties expire | -1 to disable
-bounty-expire: -1
+# make old bounties expire after a while
+bounty-expire:
+  # how many real days until bounties expire | -1 to disable
+  # the lowest this can go is 0.00347 which is 5 minutes
+  # check auto-bounties for their expiry time
+  time: -1
+  # track the player while they are offline
+  offline-tracking: true
+  # give the bounty amount to the receiver if it expires.
+  # if you change this, change the expired-bounty message in language.yml because it won't be accurate anymore
+  reward-receiver: false
 ```
 ## Claiming Friends' Bounties
 This is most likely your biggest problem. Players will allow their friends to claim their bounties to get the rewards. The most common way to prevent this is to add penalties when you die with a bounty. The `death-tax` option is similar to the `bounty-tax` option except the player who dies gets taxed when they die. This is paid at the time of death. The downside of this is that depending on what you use for currency, the player may end up having negative currency or not paying the whole tax if they don't have the required amount.
