@@ -33,10 +33,12 @@ Messages can be sent through action commands too.
 * [message_player] sends a message to the player using the NotBounties prefix
 * [message_killer] sends a message to the killer using the NotBounties prefix **Bounty Claim Only**
 * [broadcast] sends a message to everyone using the NotBounties prefix besides the people with bounty broadcast disabled
+
 To open a GUI, use `[gui] (gui name) (page) (leaderboard/offline)`. Only the GUI name is required Here are a few examples:
 * `[gui] bounty-gui` opens the bounty-gui GUI
 * `[gui] leaderboard 1 kills` opens the leaderboard GUI at page 1 for the kills leaderboard
 * `[gui] set-bounty 1 offline` opens the set-bounty GUI at page 1 including the offline players
+
 Commands can also be run after accepting input from a player with prompts
 * `[pprompt] (command) <what value>` player executes the completed command
 * `[cprompt] (command) <what value>` console executes the completed command
