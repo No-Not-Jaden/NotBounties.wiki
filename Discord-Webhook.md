@@ -1,5 +1,3 @@
-**WIP PAGE**
-
 Messages can be sent from NotBounties to Discord without any external plugin. All configuration is located in the [webhooks.yml](https://github.com/No-Not-Jaden/NotBounties/blob/master/src/main/resources/webhook.yml) file
 # Setup
 * Create your webhook link in Discord. Server Settings > Webhooks > Create Webhook
@@ -47,3 +45,9 @@ content:
     ...
 ```
 The `name` is the title of the field and is displayed on top. The `value` is the description of the field and is displayed under the title. The `inline` option will determine if the text will be on the same line of text from other fields. This is only if there is enough space on the line.
+
+***
+
+# Related Pages
+* [webhooks.yml](https://github.com/No-Not-Jaden/NotBounties/blob/master/src/main/resources/webhook.yml)
+* [Discord's Intro to Webhooks](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks)
