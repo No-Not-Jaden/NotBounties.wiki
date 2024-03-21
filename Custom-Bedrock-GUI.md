@@ -70,7 +70,7 @@ The `completion-commands` option will run a set of commands after the GUI is com
 * numerical input components
 * slider components
 * numerical dropdown components
-For more specific value gathering, `{value<x>}` can be used to get values from specific components. The <x> corresponds to the component order in the `components` list. Ex: consider the following configuration
+For more specific value gathering, `{value<x>}` can be used to get values from specific components. The `<x>` corresponds to the component order in the `components` list. Ex: consider the following configuration
 ```yaml
 gui-type:
 # other GUI settings...
@@ -78,14 +78,15 @@ gui-type:
 # completion commands list
 completion-commands:
   - 'say {value1} loves {value2}`
-# components
+
+# components list
 components:
   1: person-input
   3: object-selector
 ```
 The `person-input` and `object-selector` texts are references to custom components in the `custom-components` section. These could be any component except a button. `{value1}` corresponds to the `person-input` component and `{value2}` corresponds to the `object-selector` component. Note that the name of the options don't have to match the value number. The name of the options are for the order of their display; skipping numbers won't change their order. If the GUI user inputs "Lisa" for the first input, and selects "Cats" for the second input, the completion command will run `say Lisa loved Cats`.
 ### All Form Placeholders
-* `{player<x>}` will be replaced with the name of the <x> player displayed in the GUI.
+* `{player<x>}` will be replaced with the name of the `<x>` player displayed in the GUI.
 * [Action Command Placeholders](https://github.com/No-Not-Jaden/NotBounties/wiki/Action-Commands)
 ## Components
 This is the most important setting in the GUI. It controls where the custom components are in the GUI and which form type will be used. If you want to learn about how to create your own custom component, scroll down a little bit to the custom components section.
@@ -100,5 +101,88 @@ Components will be positioned in numerical order - lower numbers will be at the 
     1: next
 ```
 # Custom Components
+In the `custom-components` configuration section, you can create your own components to be displayed in the form. The format for custom components is
+```yaml
+custom-components:
+  component-key: # This is the key used in the components section in the GUI settings
+    text: 'Text of component' # This is the text displayed on the component
+    type: BUTTON # This is the type of component. The additional options that can be used depend on the type
+    # This is a list of action commands that will be run
+    # If the type isn't a button, the commands will be run when the form is completed
+    # If you can select or input a value, {value} will be replaced with it
+    commands: 
+      - 'say Action commands can be run here!' 
+    # additional component specific settings...
+```
+## Component Types
+There are 7 different component types that you can use in your forms.
+### Label
+The label component is the most simple component. It just displays text. You can use commands, but I would recommend putting them in the `completion-commands` list instead.
+```yaml
+  label-component:
+    text: 'Label here!'
+    type: LABEL
+```
+### Button
+The button component can be clicked and display an image next to the text. The commands will only be run if this button is clicked. The image option is not required for the button to work. The button component cannot be used in a custom form.
+```yaml
+  button-component:
+    text: 'Click me for cookies!'
+    type: BUTTON
+    image: 'https://static.wikia.nocookie.net/minecraft_gamepedia/images/b/b3/Cookie_JE2_BE2.png'
+    commands:
+      - 'minecraft:give {player} cookie 1'
+```
+### Toggle
+The toggle component is a custom form component similar to a button, but the state is saved. The `default` option controls the state of the button when the form is opened. You can control which commands are run when the button is on or off by adding `<ON>` or `<OFF>` to the beginning of the line.
+```yaml
+toggle-component:
+    text: '&aDonate 1 dollar to children in need?'
+    type: TOGGLE
+    # default value true/false or on/off
+    default: false
+    # add <ON> or <OFF> at the beginning to change when the command is executed
+    commands:
+      - '<OFF> tell {player} You should have donated to the children in need.'
+      - '<OFF> kill {player}'
+      - '<ON> tell {player} Thank you for supporting the children!'
+      - '<ON> clear {player} diamond 1'
+```
+### INPUT
+The input component is a custom form component that allows the user to input text. The `placeholder` option controls the text in the component when the form is opened.
+```yaml
+  input-component:
+    text: '&aCats to fall out of the sky:'
+    type: INPUT
+    # text that goes in the input before any value
+    placeholder: '0'
+    commands:
+      - 'minecraft:summon minecraft:cat ~ ~10 ~'
+```
+### Dropdown
+The dropdown component is a custom form component that allows the user to select from different options from a dropdown box. The `options` option is the list of items in the dropdown box. The first item in the list is the one selected when the GUI is opened. If the commands list is the same size as the options list, the command in the same position as the selected item will be the only command run. If the lists are different sizes, all of the commands are run and `{dropdown}` is replaced with the text selected
+```yaml
+dropdown-component:
+    text: '&8Remove Specific Player:'
+    type: DROPDOWN
+    # text that appears in the dropdown
+    # the first line is the default
+    options:
+      - 'Choose a player'
+      - 'Karen_23'
+      - 'jj_the_jetplane_'
+      - 'Notch'
+      - 'MsGracodile'
+      - 'Berry_Allan490'
+      - '_xXPRISOMXx_'
+      - '@p'
+      - 'Were33445'
+    # the command that occurs after a selection
+    # if the dropdown list is the same size as the command list,
+    # the only command that will execute is the one with the same index of the clicked box
+    # otherwise, all commands are run and {dropdown} is replaced with the text clicked
+    commands:
+      - 'ban {dropdown}'
+```
 
 WIP
