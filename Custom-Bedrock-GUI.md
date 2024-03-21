@@ -184,5 +184,43 @@ dropdown-component:
     commands:
       - 'ban {dropdown}'
 ```
+### Slider
+The slider options is a bar representing numerical values where the user can slide a selector across the bar to select a specific value. The `min` and `max` options are the minimum and maximum values that can be selected on the slider. The `step` option is the minimum change that the user can do with the slider. The `default` option is the value the slider is on when the form is opened.
+```yaml
+  slider-component:
+    text: '&3Minecraft Servers You Play on' #': (amount)' is followed after this
+    type: SLIDER
+    # a number or placeholder
+    # {balance} for the user's balance
+    # {min_bounty} for the minimum bounty amount
+    min: '1'
+    max: '20'
+    # step size for the slider
+    step: 1
+    # value to start on
+    default: 1
+    commands:
+      - 'tell admin {player} plays on {value} Minecraft servers!'
+```
+### Step Slider
+The step slider is similar to the slider, but uses text instead of numerical values. The `options` list controls what items are on the slider. The `default-step` option controls how far the slider is slid to the right when the form is opened. 
+```yaml
+step-slider-component:
+    text: '&6Rate Your Experience Today:'
+    type: STEP_SLIDER
+    # what the slider starts on - 5 stars will be the default in this example
+    default-step: 5
+    # slider options
+    options:
+      - '★'
+      - '★★'
+      - '★★★'
+      - '★★★★'
+      - '★★★★★'
+```
 
-WIP
+***
+
+# Related Pages
+* [bedrock-gui.yml](https://github.com/No-Not-Jaden/NotBounties/blob/master/src/main/resources/bedrock-gui.yml)
+* [Action Commands](https://github.com/No-Not-Jaden/NotBounties/wiki/Action-Commands)
