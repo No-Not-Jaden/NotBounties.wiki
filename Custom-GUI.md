@@ -35,7 +35,7 @@ The `gui-name` option refers to the title of the inventory that is opened. It wi
   gui-name: '&d&lBounties &9&lPage'
 ```
 ## Add Page
-The `add-page` option refers to adding a page number to the title of the GUI. This is useful for servers with a lot of people.
+The `add-page` option refers to adding a page number to the title of the GUI. This is useful for servers with a lot of people. Alternatively, `{page}` and `{page_max}` can be used in the name to display the current page and maximum page.
 ```yaml
   add-page: true
 ```
