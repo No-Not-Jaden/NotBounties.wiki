@@ -32,17 +32,56 @@ The `remove-page-items` option controls if components with the `[next]` or `[bac
   remove-page-items: true
 ```
 ## Player Text
-The `player-text` option controls the text next to the player in GUIs that display players. This option is not required.
+The `player-text` option controls the text next to the player in GUIs that display players. The `set-whitelist` GUI will apply a ChatColor to the text depending if the player is whitelisted. This option is not required.
 ```yaml
   # text next to the player
   player-text: '&c&l{player}&8: &4{amount}'
 ```
-## Player Button Commands
+## Player Button Commands & Max Players
 The `player-button-commands` option allow you to run commands when a player button is clicked. This will only do anything in a simple form. This option is not required either way.
 ```yaml
   # these commands are activated when a player button is clicked
   player-button-commands:
     - '[p] bounty check {player}'
 ```
+The `max-players` option controls the maximum number of players per page that will be displayed. Unlike the Java GUI, there aren't any slots to choose where the players are listed, so they are all listed together. This option is not required.
+```yaml
+  # max amount of players shown in one page
+  max-players: 10
+```
+## Completion Commands
+The `completion-commands` option will run a set of commands after the GUI is completed. If the form type is simple or modal, these commands are run when any button is clicked. If the form type is custom, these commands are run when the submit button is clicked. This is also where you handle the result of the custom form. To do that, there are a few placeholders that can be used.
+### Custom Form Placeholders
+`{value}` looks for components in this order
+* non-numerical input components with no commands
+* step-slider components with no commands
+* dropdown components with no commands
+* non-numerical input components
+* step-slider components
+* dropdown components
+`{quantity}` looks for components in this order
+* numerical input components with no commands
+* slider components with no commands
+* numerical dropdown components with no commands
+* numerical input components
+* slider components
+* numerical dropdown components
 
+```yaml
+  # if this is a custom form:
+  # the {value} text is decided by
+  # any non-numerical input components with no commands
+  # else -> any step-slider components with no commands
+  # else -> any dropdown components with no commands
+  # else -> any non-numerical input components
+  # else -> any step-slider components
+  # else -> any dropdown components
+  # the {quantity} amount is decided by the same thing except
+  # it uses the regular slider and the dropdown and input must be numbers
+  # this feature is useful for having multiple ways to input a value and using only one
+  # to use specific values of inputs, use {value<x>} where x is the component number
+  # ex: {value3} will be the value of the price-select-input component
+  completion-commands:
+    - '[p] bounty {player1} {quantity}'
+```
 WIP
