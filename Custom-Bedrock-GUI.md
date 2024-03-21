@@ -51,6 +51,10 @@ The `max-players` option controls the maximum number of players per page that wi
 ```
 ## Completion Commands
 The `completion-commands` option will run a set of commands after the GUI is completed. If the form type is simple or modal, these commands are run when any button is clicked. If the form type is custom, these commands are run when the submit button is clicked. This is also where you handle the result of the custom form. To do that, there are a few placeholders that can be used.
+```yaml
+  completion-commands:
+    - '[p] bounty {player1} {quantity}'
+```
 ### Custom Form Placeholders
 `{value}` looks for components in this order
 * non-numerical input components with no commands
@@ -66,22 +70,35 @@ The `completion-commands` option will run a set of commands after the GUI is com
 * numerical input components
 * slider components
 * numerical dropdown components
-
+For more specific value gathering, `{value<x>}` can be used to get values from specific components. The <x> corresponds to the component order in the `components` list. Ex: consider the following configuration
 ```yaml
-  # if this is a custom form:
-  # the {value} text is decided by
-  # any non-numerical input components with no commands
-  # else -> any step-slider components with no commands
-  # else -> any dropdown components with no commands
-  # else -> any non-numerical input components
-  # else -> any step-slider components
-  # else -> any dropdown components
-  # the {quantity} amount is decided by the same thing except
-  # it uses the regular slider and the dropdown and input must be numbers
-  # this feature is useful for having multiple ways to input a value and using only one
-  # to use specific values of inputs, use {value<x>} where x is the component number
-  # ex: {value3} will be the value of the price-select-input component
-  completion-commands:
-    - '[p] bounty {player1} {quantity}'
+gui-type:
+# other GUI settings...
+
+# completion commands list
+completion-commands:
+  - 'say {value1} loves {value2}`
+# components
+components:
+  1: person-input
+  3: object-selector
 ```
+The `person-input` and `object-selector` texts are references to custom components in the `custom-components` section. These could be any component except a button. `{value1}` corresponds to the `person-input` component and `{value2}` corresponds to the `object-selector` component. Note that the name of the options don't have to match the value number. The name of the options are for the order of their display; skipping numbers won't change their order. If the GUI user inputs "Lisa" for the first input, and selects "Cats" for the second input, the completion command will run `say Lisa loved Cats`.
+### All Form Placeholders
+* `{player<x>}` will be replaced with the name of the <x> player displayed in the GUI.
+* [Action Command Placeholders](https://github.com/No-Not-Jaden/NotBounties/wiki/Action-Commands)
+## Components
+This is the most important setting in the GUI. It controls where the custom components are in the GUI and which form type will be used. If you want to learn about how to create your own custom component, scroll down a little bit to the custom components section.
+
+Components will be positioned in numerical order - lower numbers will be at the top of the form, and higher numbers will be at the bottom of the form. It is good practice to keep your options in numerical order in the configuration when editing. If players will be displayed in a simple form, like with the set-whitelist GUI, the player buttons will be displayed at the 0 position, so in the set-whitelist example below, it will be between the back and next components.
+```yaml
+  # set-whitelist components
+  components:
+    -3: return-selection
+    -2: add-offline
+    -1: back
+    1: next
+```
+# Custom Components
+
 WIP
