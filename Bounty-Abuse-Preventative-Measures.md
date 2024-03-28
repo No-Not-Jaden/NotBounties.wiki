@@ -42,10 +42,13 @@ bounty-claim-commands:
   - '>(4999.99) tempban {player} 6h Your bounty was claimed by {killer}!' # >5000
 ```
 The final way to prevent claiming friends' bounties is to deny claiming when players are on the same team. NotBounties can check for teams in a few ways.
-1. TownyAdvanced hook to check if players are in the same town, nation, or are in allied nations
-2. BetterTeams hook to check if players are on the same team or allied with another team
-3. PlaceholderAPI hook to check if players have the same placeholder value - This will allow plugins that NotBounties doesn't hook into to check the team
-4. Minecraft Scoreboard Teams checking
+1. PlaceholderAPI hook to check if players have the same placeholder value - This will allow plugins that NotBounties doesn't hook into to check the team
+2. Minecraft Scoreboard Teams checking
+3. TownyAdvanced hook to check if players are in the same town, nation, or are in allied nations
+4. BetterTeams hook to check if players are on the same team or allied with another team
+5. KingdomsX hook to check if the players are in the same town, nation, or are in allied nations
+6. Lands hook to check if the players are in the same land, nation, or are in an allied land or nation
+
 Feel free to suggest additional plugins for NotBounties to hook into in the [discord](https://discord.gg/zEsUzwYEx7). The downside of this option is that most of the time players can bypass this restriction by leaving the team and rejoining after the bounty has been claimed.
 ```yaml
 # allow players on the same team claim each-other's bounties
@@ -57,17 +60,40 @@ teams:
   # ex: '%luckperms_prefix%' would prevent anyone with the same prefix from killing each other
   placeholder: ''
   # <===> BetterTeams <===>
-  # claim if on the same BetterTeams team (Must have BetterTeams installed)
-  bt-claim: false
-  # claim if allied with each other's BetterTeams team
-  bt-allies: false
+  better-teams:
+    # claim if on the same BetterTeams team
+    team: false
+    # claim if allied with each other's BetterTeams team
+    ally: false
   # <===> TownyAdvanced <===>
-  # claim if in the same nation
-  towny-nation: false
-  # claim if in the same town
-  towny-town: false
-  # claim if nations are allied
-  towny-allies: false
+  towny-advanced:
+    # claim if in the same nation
+    nation: false
+    # claim if in the same town
+    town: false
+    # claim if nations are allied
+    ally: false
+  # <===> KingdomsX <===>
+  kingdoms-x:
+    # claim if in the same nation
+    nation: false
+    # claim if nations are allied
+    nation-ally: false
+    # claim if in the same kingdom
+    kingdom: false
+    # claim if kingdoms are allied
+    kingdom-ally: false
+  # <===> Lands <===>
+  # The claim_bounty flag can be used
+  lands:
+    # claim if in the same nation
+    nation: false
+    # claim if nations are allied
+    nation-ally: false
+    # claim if they are trusted in each other's lands
+    land: false
+    # claim if lands are allied
+    land-ally: false
 ```
 ## Bullying Specific Players
 Bullying specific players is hard to mitigate, and the easiest solution is to have a good moderation team. NotBounties can help prevent bullying with bounties with a few config options. First, the 'grace-period' option under the 'immunity' configuration section allows a grace period to be set after a bounty has been claimed. Increasing this will prevent someone from claiming too many bounties on the same person.
@@ -76,7 +102,7 @@ immunity:
   # in SECONDS how long before a player can set a bounty on a player that was just killed with a bounty
   grace-period: 10
 ```
-Second, the `pvp-restrictions` option will prevent players without bounties from PVPing in certain worlds. This will require players to spend money on a bounty before they can hurt anyone. 
+Second, restricting where bounties can be claimed can give players safe places to hang around. If you have WorldGuard on your server, you can set the region flag `claim-bounties` to restrict bounty claiming. Alternatively, the `pvp-restrictions` option goes a step further by preventing players without bounties from PVPing in certain worlds. This will require players to spend money on a bounty before they can hurt anyone. 
 ```yaml
 # restrict PVP
 pvp-restrictions:
