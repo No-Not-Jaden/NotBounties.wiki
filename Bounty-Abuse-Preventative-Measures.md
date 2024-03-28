@@ -102,7 +102,9 @@ immunity:
   # in SECONDS how long before a player can set a bounty on a player that was just killed with a bounty
   grace-period: 10
 ```
-Second, restricting where bounties can be claimed can give players safe places to hang around. If you have WorldGuard on your server, you can set the region flag `claim-bounties` to restrict bounty claiming. Alternatively, the `pvp-restrictions` option goes a step further by preventing players without bounties from PVPing in certain worlds. This will require players to spend money on a bounty before they can hurt anyone. 
+Second, restricting where bounties can be claimed can give players safe places to hang around. If you have [WorldGuard](https://dev.bukkit.org/projects/worldguard) on your server, you can set the region flag `claim-bounties` to restrict bounty claiming. 
+
+Alternatively, the `pvp-restrictions` option goes a step further by preventing players without bounties from PVPing in certain worlds. This will require players to spend money on a bounty before they can hurt anyone. 
 ```yaml
 # restrict PVP
 pvp-restrictions:
