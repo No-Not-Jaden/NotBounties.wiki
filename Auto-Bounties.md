@@ -6,7 +6,7 @@ To increase the excitement on your server, there are 3 ways bounties can be plac
   expire-time: -1
 ```
 # Murder Bounties
-Bounties can be set on another player for murder. All of these configuration options are located in the `murder-bounty` configuration section.
+Bounties can be set on another player for murder. All of these configuration options are located in the `murder-bounty` configuration section. Players with the `notbounties.immunity.murder` permission will not have murder bounties set on them if this feature is enabled.
 ## Player Cooldown
 The `player-cooldown` option stops players from abusing murder bounties. Here you can define how many seconds between bounties set on any specific player for murder. If you have a very competitive economy, I would suggest increasing this.
 ```yaml
@@ -23,7 +23,7 @@ The `exclude-claiming` option controls whether murder bounties will be placed on
   exclude-claiming: true
 ```
 # Random Bounties
-Random bounties can be set on players every so often. All of these configuration options are located in the `random-bounties` configuration section.
+Random bounties can be set on players every so often. All of these configuration options are located in the `random-bounties` configuration section. Players with the `notbounties.immunity.random` permission will not have random bounties set on them if this feature is enabled.
 ## Min & Max Time
 The `min-time` and `max-time` control the minimum and maximum times that random bounties can be set. A random bounty can be set any time between the minimum time and the maximum time. These are both in seconds. There are 86400 seconds in a day. A minimum time set for 43200 and a maximum time set for 86400 seconds will set a bounty between 12-24 hours after the last random bounty was set.
 ```yaml
@@ -41,7 +41,7 @@ Similarly to [Min & Max Time](https://github.com/No-Not-Jaden/NotBounties/wiki/A
   max-price: 100
 ```
 # Timed Bounties
-Timed bounties are similar to random bounties but the random part is removed. After a specified amount of time has passed for a player, a bounty will be placed on them. The time to the next bounty is tracked per player.
+Timed bounties are similar to random bounties but the random part is removed. After a specified amount of time has passed for a player, a bounty will be placed on them. The time to the next bounty is tracked per player. Players with the `notbounties.immunity.timed` permission will not have timed bounties set on them if this feature is enabled.
 ## Time
 `time` controls the number of seconds between each bounty. Set to 0 to disable timed bounties.
 ```yaml
