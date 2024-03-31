@@ -45,7 +45,15 @@ Commands can also be run after accepting input from a player with prompts
 ```yaml
 # prompt example
 commands:
-  - '[pprompt] bounty {slot13} <&eWhat amount?>'
+  - '[pprompt] bounty {slot13} <&eEnter in chat the bounty amount or type "cancel" to cancel.>'
+```
+If you are using a command that isn't from NotBounties, then it may be useful to specify the response type in your prompt. The two different response types are `NUMBER` and `PLAYER`.
+* `[pprompt] (command) <NUMBER~what number>`
+* `[pprompt] (command) <PLAYER~what player>`
+```yaml
+# prompt example for other commands
+commands:
+  - '[cprompt] give <PLAYER~&eEnter in chat a player name or type "cancel" to cancel.> DIAMOND 1'
 ```
 Here are a few GUI specific actions **GUI Only**
 * `[close]` Closes the GUI
