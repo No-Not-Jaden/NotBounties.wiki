@@ -39,9 +39,15 @@ immunity:
   # in SECONDS how long before a player can set a bounty on a player that was just killed with a bounty
   grace-period: 10
 ```
+# Auto Bounty Immunity
+You can make players immune to [Auto Bounties](https://github.com/No-Not-Jaden/NotBounties/wiki/Auto-Bounties) by giving them a permission for   the related auto bounty.
+* `notbounties.immunity.murder` Immune to murder bounties
+* `notbounties.immunity.random` Immune to random bounties
+* `notbounties.immunity.timed` Immune to timed bounties
 
 ***
 
 # Related Pages
 * [Currency and Number Formatting](https://github.com/No-Not-Jaden/NotBounties/wiki/Currency-and-Number-Formatting)
+* [Auto Bounties](https://github.com/No-Not-Jaden/NotBounties/wiki/Auto-Bounties)
 * [config.yml](https://github.com/No-Not-Jaden/NotBounties/blob/master/src/main/resources/config.yml)
