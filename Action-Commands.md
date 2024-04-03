@@ -55,6 +55,20 @@ If you are using a command that isn't from NotBounties, then it may be useful to
 commands:
   - '[cprompt] give <PLAYER~&eEnter in chat a player name or type "cancel" to cancel.> DIAMOND 1'
 ```
+Prompt attempts, cancel words, and time limit can be edited with the `prompts` configuration section in the [config.yml](https://github.com/No-Not-Jaden/NotBounties/blob/master/src/main/resources/config.yml) file.
+```yaml
+# prompt feature settings for action commands
+prompts:
+  # how many attempts the player gets before the prompt is canceled
+  attempts: 5
+  # typing these words in chat will exit the prompt
+  cancel-words:
+    - 'cancel'
+    - 'exit'
+  # the time the player has to type in an answer to the prompt before it times out
+  # in seconds
+  time-limit: 30
+```
 Here are a few GUI specific actions **GUI Only**
 * `[close]` Closes the GUI
 * `[next] <amount>` Moves to the next page with an optional amount of pages to move
