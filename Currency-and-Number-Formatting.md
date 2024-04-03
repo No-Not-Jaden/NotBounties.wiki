@@ -176,6 +176,19 @@ buy-own-bounties:
   # bounty set for $100 would have to be bought for $125
   cost-multiply: 1.25
 ```
+## Redeem Reward Later / Vouchers
+The `redeem-reward-later` configuration section allows you to give players vouchers for claiming bounties instead of the money directly. If [manual economy](https://github.com/No-Not-Jaden/NotBounties/wiki/Currency-and-Number-Formatting/_edit#manual-economy) is set to automatic, clicking with the voucher in your hand will redeem it for your currency. You can also choose to have a different voucher for every different person who spent money on the bounty with the `voucher-per-setter` option. For customizing the voucher item, name and lore of the item can be changed in the [language.yml](https://github.com/No-Not-Jaden/NotBounties/blob/master/src/main/resources/language.yml) file. The `setter-lore-addition` text will be added to the end of the item lore for each setter the voucher represents.
+```yaml
+# this will give players a piece of paper after claiming a bounty that can be right-clicked to redeem the reward
+redeem-reward-later:
+  enabled: false
+  # this will give a voucher for every different person who set a bounty
+  voucher-per-setter: false
+  # additional line or lines at the end of bounty-voucher-lore in language.yml
+  # leave blank for no line addition
+  # if you decide to not use this and are using voucher-per-setter, you can get the specific setter amount in bounty-voucher-name and bounty-voucher-lore with {amount} in the language.yml file
+  setter-lore-addition: '&8{player} set a bounty of {amount}'
+```
 
 ***
 
