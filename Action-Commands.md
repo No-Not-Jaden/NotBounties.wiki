@@ -6,6 +6,10 @@ Action commands are a useful tool to do way more than just a static command. Act
 * `{amount}` is replaced with the value of the player's bounty (if applicable)
 * `{bounty}` is replaced with the formatted value of the player's bounty (if applicable)
 * `{cost}` is replaced with the currency prefix, formatted bounty value, and currency suffix (if applicable)
+* `{time}` is replaced by the current local time of the machine
+* `{c_prefix}` is replaced by the currency prefix
+* `{c_suffix}` is replaced by the currency suffix
+* `{balance}` is replaced by the player's balance
 * `{page}` is replaced with the GUI page **GUI Only**
 * `{slot<x>}` is replaced with the name of the owner of the skill in that slot, or if there is no skull, it will be replaced with the item's name **GUI Only**
 * `{player<x>}` is replaced with the name of the <x> player in the GUI. If there are 3 players in the GUI, {player2} will be the second player in the GUI (with respect to how player-slots are ordered) **GUI Only** 
