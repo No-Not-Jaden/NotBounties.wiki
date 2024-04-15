@@ -15,6 +15,8 @@ The `username` option controls the username of the webhook when the message is s
 The `message` option controls the regular text that is sent. This is the normal Discord message.
 ## Switch Images
 The `switch-images` option switches the avatar image and the image displayed in the message. By default, the avatar image is the player, and the message image is the receiver. 
+## Send Image
+The `send-image` option controls whether an image should be sent of the player head in the embed.
 ## Embed
 The rest of the options are for the embed in the message. This is the box with text that bots usually send and normal players can't.
 ### Title
