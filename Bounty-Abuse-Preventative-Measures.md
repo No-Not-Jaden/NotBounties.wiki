@@ -104,20 +104,30 @@ immunity:
 ```
 Second, restricting where bounties can be claimed can give players safe places to hang around. If you have [WorldGuard](https://dev.bukkit.org/projects/worldguard) on your server, you can set the region flag `claim-bounties` to restrict bounty claiming. 
 
-Alternatively, the `pvp-restrictions` option goes a step further by preventing players without bounties from PVPing in certain worlds. This will require players to spend money on a bounty before they can hurt anyone. 
+Alternatively, the `pvp-restrictions` option goes a step further by preventing players without bounties from PVPing in certain worlds. The main feature requires players to spend money on a bounty before they can hurt anyone. There is also a combat logging feature to stop players from logging out before getting killed. 
 ```yaml
+# restrict PVP
 # restrict PVP
 pvp-restrictions:
   # worlds to restrict PVP
+  # set to the following if you want it to apply to all worlds
+  #worlds: []
   worlds:
     - pvp_restriction_world
   # pvp rules
+  # 0 - only combat logging is used
   # 1 - players can only damage other players with bounties
   # 2 - players can damage other players with bounties and those players can fight back
   # 3 - players can damage other players with bounties and players with bounties can damage anyone
   rule: 2
   # if rule is set to 2 - the time in seconds that players with bounties can fight back after taking damage from another player
   pvp-time: 60
+  # claim bounties if players combat-log
+  combat-logging:
+    # time in seconds that a player must be without combat to log out without losing their bounty - 0 to disable
+    time: 0
+    # send the combat-tag and combat-safe messages when they are tagged
+    send-message: false
 ```
 Third, the `max-setters` option limits the amount of people who can set a bounty on a single person. This is useful if multiple people are ganging up on a single person. The downside to this option is that players can bypass this by sending currency to a single person to set a bounty, and this option limits the usage of bounties.
 ```yaml
