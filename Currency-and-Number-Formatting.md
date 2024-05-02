@@ -49,6 +49,11 @@ The object of the currency is the name of the [material](https://hub.spigotmc.or
 ```yaml
   object: 'DIAMOND'
 ```
+### Custom Model Data
+You can specify currency items to need custom model data for them to be used. This is an example of specifying the custom model data 54321
+```yaml
+  object: 'PAPER<54321>'
+```
 ## Placeholder as Currency
 Placeholders can be used as currency if NotBounties doesn't hook into your currency plugin. Using a placeholder required [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) to be installed.
 ### Object
