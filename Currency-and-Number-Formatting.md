@@ -54,6 +54,8 @@ You can specify currency items to need custom model data for them to be used. Th
 ```yaml
   object: 'PAPER<54321>'
 ```
+### Special Item as Currency
+If you want to add enchantments, a custom name, or more customization to your item, check out [this guide](https://github.com/No-Not-Jaden/NotBounties/wiki/Special-Item-as-Currency)
 ## Placeholder as Currency
 Placeholders can be used as currency if NotBounties doesn't hook into your currency plugin. Using a placeholder required [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) to be installed.
 ### Object
