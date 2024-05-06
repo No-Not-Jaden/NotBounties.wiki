@@ -1,4 +1,8 @@
-NotBounties provides the feature to use bedrock forms instead of the java chest interface. To use this feature, you must have GeyserMC and Floodgate installed on your server. You can download them [here](https://geysermc.org/download). The settings for this GUI can be found in the [bedrock-gui.yml](https://github.com/No-Not-Jaden/NotBounties/blob/master/src/main/resources/bedrock-gui.yml) file.  <TODO: Insert example picture>
+NotBounties provides the feature to use bedrock forms instead of the java chest interface. To use this feature, you must have GeyserMC and Floodgate installed on your server. You can download them [here](https://geysermc.org/download). The settings for this GUI can be found in the [bedrock-gui.yml](https://github.com/No-Not-Jaden/NotBounties/blob/master/src/main/resources/bedrock-gui.yml) file.  
+
+![Bounty GUI](https://github.com/No-Not-Jaden/NotBounties/assets/62413473/a725ef4f-8e85-477c-8e6c-4817296df97c)
+![Price Select GUI](https://github.com/No-Not-Jaden/NotBounties/assets/62413473/79e797a4-a2be-48fc-9e0e-b1e86e08c414)
+
 # Form Types
 There are 3 different form types that can be displayed to a Bedrock player. The form that is used for each GUI is automatically selected depending on how many buttons there are.
 ## Simple Form (>2 Buttons)
