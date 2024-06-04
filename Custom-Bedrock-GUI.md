@@ -138,19 +138,19 @@ The button component can be clicked and display an image next to the text. The c
       - 'minecraft:give {player} cookie 1'
 ```
 ### Toggle
-The toggle component is a custom form component similar to a button, but the state is saved. The `default` option controls the state of the button when the form is opened. You can control which commands are run when the button is on or off by adding `<ON>` or `<OFF>` to the beginning of the line.
+The toggle component is a custom form component similar to a button, but the state is saved. The `default` option controls the state of the button when the form is opened. You can control which commands are run when the button is on or off by adding `[ON]` or `[OFF]` to the beginning of the line.
 ```yaml
 toggle-component:
     text: '&aDonate 1 dollar to children in need?'
     type: TOGGLE
     # default value true/false or on/off
     default: false
-    # add <ON> or <OFF> at the beginning to change when the command is executed
+    # add [ON] or [OFF] at the beginning to change when the command is executed
     commands:
-      - '<OFF> tell {player} You should have donated to the children in need.'
-      - '<OFF> kill {player}'
-      - '<ON> tell {player} Thank you for supporting the children!'
-      - '<ON> clear {player} diamond 1'
+      - '[OFF] tell {player} You should have donated to the children in need.'
+      - '[OFF] kill {player}'
+      - '[ON] tell {player} Thank you for supporting the children!'
+      - '[ON] clear {player} diamond 1'
 ```
 ### INPUT
 The input component is a custom form component that allows the user to input text. The `placeholder` option controls the text in the component when the form is opened.
