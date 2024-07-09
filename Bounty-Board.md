@@ -1,3 +1,6 @@
+
+![2024-07-08_20 21 46](https://github.com/No-Not-Jaden/NotBounties/assets/62413473/1f095df5-c08e-4608-92d6-3b9bb1625a59)
+
 The bounty board uses [bounty posters](https://github.com/No-Not-Jaden/NotBounties/wiki/Bounty-Posters) to display the top bounties as maps on item frames. 
 # Usage
 All commands for bounty boards must be used in-game.
