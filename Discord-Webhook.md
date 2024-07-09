@@ -1,3 +1,6 @@
+
+![Webhook Picture](https://github.com/No-Not-Jaden/NotBounties/assets/62413473/8dc02548-44cb-4791-b5d1-020aac1da5bb)
+
 Messages can be sent from NotBounties to Discord without any external plugin. All configuration is located in the [webhooks.yml](https://github.com/No-Not-Jaden/NotBounties/blob/master/src/main/resources/webhook.yml) file
 # Setup
 * Create your webhook link in Discord. Server Settings > Webhooks > Create Webhook
