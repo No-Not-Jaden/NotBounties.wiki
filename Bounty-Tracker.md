@@ -1,4 +1,6 @@
-# Overview
+
+![Bounty Tracker Picture](https://github.com/No-Not-Jaden/NotBounties/assets/62413473/58caecab-7385-4b13-967d-e8950bf8505d)
+
 The bounty tracker feature allows players to track players with bounties using a special compass. This compass will show the direction of the player with optional additional information like world, coordinates, or distance. By default, this is enabled, but only admins can obtain the compass. 
 # Commands
 * `/bounty tracker (player)` Gives you a compass that tracks a player with a bounty.
