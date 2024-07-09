@@ -1,4 +1,6 @@
-# Overview
+
+![Wanted Tags Picture](https://github.com/No-Not-Jaden/NotBounties/assets/62413473/6ea5dcc4-c9c4-4ce6-806e-5fc51edd0596)
+
 The wanted tags feature displays extra tags above a player's head when they reach a certain bounty. By default, this will display a player's bounty, but it can be changed to whatever you want.
 # Placeholder
 The placeholder `%notbounties_wanted%` will return the same text that is on the tag whether the feature is enabled or not. If you want to use an existing tags plugin, you can use this placeholder along with [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/).
