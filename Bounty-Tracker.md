@@ -1,18 +1,66 @@
 
 ![Bounty Tracker Picture](https://github.com/No-Not-Jaden/NotBounties/assets/62413473/58caecab-7385-4b13-967d-e8950bf8505d)
 
-The bounty tracker feature allows players to track players with bounties using a special compass. This compass will show the direction of the player with optional additional information like world, coordinates, or distance. By default, this is enabled, but only admins can obtain the compass. 
+The bounty tracker feature allows players to track players with bounties using a special compass. This compass will show the direction of the player with optional additional information like world, coordinates, or distance. 
+# Obtaining a Tracker
+Empty trackers can be obtained by crafting them or through a command. In the default config (`give-own: false`), only admins can use the command. Empty trackers are the base component for creating a bounty tracker. 
+
+This is the recipe to craft a bounty tracker in Minecraft versions above 1.17
+
+![Bounty Tracker Recipe](https://github.com/user-attachments/assets/c841d052-7759-4897-ab53-220ce309d5aa)
+
+In versions below 1.18, the spyglass is switched with a tripwire hook. In versions below 1.17, the amethyst shards are switched with paper.
+
+After you have an empty tracker, you can obtain a bounty tracker in 3 ways:
+1. Crafting a bounty tracker with 1 empty tracker and 1 player head. (`craft-tracker: true`)
+2. Clicking on a placed bounty poster in an item frame. (`poster-tracking: true`)
+3. Using the bounty tracker command while holding an empty tracker. (`write-empty-trackers: true`)
+
+After the bounty has been claimed, the tracker will reset to an empty tracker (`reset-removed-trackers: true`). You can manually turn a bounty tracker into an empty tracker by throwing it into a filled cauldron (`wash-trackers: true`).
 # Commands
 * `/bounty tracker (player)` Gives you a compass that tracks a player with a bounty.
 * `/bounty tracker (player) (receiver)` Gives receiver a compass that tracks a player with a bounty.
+Replacing the player with `empty` will give an empty tracker.
 # Permission
-Both commands require the `notbounties.admin` permission to run unless `give-own` is enabled, in which the first command will be able to be preformed by any player. To use the tracker, meaning the compass points to the active position of the player, the player must have the `notbounties.tracker` permission. Players have this permission by default.
+To run the first command, a player must have one of the following:
+- The `notbounties.admin` permission
+- The `notbounties.tracker` permission with `give-own: true`
+- The `notbounties.tracker` permission with `write-empty-trackers: true` while holding an empty tracker
+
+The second command can only be run by players with the `notbounties.admin` permission.
+
+To use all tracker features, the players must have the `notbounties.tracker` permission which is given to them by default.
 # Configuration
 All options for this feature are under the `bounty-tracker` configuration section. To disable this feature, set `enabled` to false.
 ## Give Own
 The `give-own` option allows players to give themselves their own bounty tracker. They will be able to use the command `/bounty tracker (player)` to receive a free compass tracker. 
 ```yaml
   give-own: false
+```
+## Write Empty Tracker
+The `write-empty-tracker` option allows players to use the bounty tracker command while holding an empty tracker to transform the empty tracker into a bounty tracker to track a player.
+```yaml
+  write-empty-tracker: true
+```
+## Wash Tracker
+The `wash-trackers` option allows players to throw a bounty tracker into a filled cauldron to clean the tracker an receive an empty tracker back.
+```yaml
+  wash-trackers: true
+```
+## Craft Tracker
+The `craft-tracker` option controls if players are allowed to craft an empty tracker. See [Obtaining a Tracker](https://github.com/No-Not-Jaden/NotBounties/wiki/Bounty-Tracker#obtaining-a-tracker) for the recipe.
+```yaml
+  craft-tracker: true
+```
+## Poster Tracking
+The `poster-tracking` option controls if players are allowed to click a placed bounty poster with an empty tracker to convert that tracker into a bounty tracker.
+```yaml
+  poster-tracking: true
+```
+## Reset Removed Trackers
+The `reset-removed-trackers` option controls if bounty trackers are turned into empty trackers instead of being removed after the bounty is claimed.  This uses the below Remove option when resetting trackers.
+```yaml
+reset-removed-trackers: true
 ```
 ## Remove
 The `remove` option decides how to remove old compasses that have already had their bounty claimed. 4 different settings for this correlate to numbers 0-3.
