@@ -10,6 +10,16 @@ I don't recommend this on public servers because allowing players to get free it
 ```yaml
   give-own: false
 ```
+## Crafting Posters
+To craft a bounty poster, all you need is a player head of the person you want to create the poster for and an empty map. You can only craft posters for players with an active bounty.
+```yaml
+  craft-poster: true
+```
+## Wash Posters
+Washing a poster will turn a bounty poster into a regular empty map. To wash a poster, throw a bounty poster into a filled cauldron.
+```yaml
+ wash-poster: true
+```
 ### Toggling the Bounty Reward
 This is turned on by default, and bounty rewards will be displayed on the posters. This requires the maps to be updated every so often. The interval that the posters update can be changed with the [`update-interval`](https://github.com/No-Not-Jaden/NotBounties/wiki/Bounty-Posters#update-interval) option. To change this feature, change the `display-reward` option.  Disabling this feature can improve server performance but will change the location of the name to be centered. I suggest setting `clean-posters` to true. More information can be found in the [Clean Posters](https://github.com/No-Not-Jaden/NotBounties/wiki/Bounty-Posters#clean-posters) section.
 ```yaml
