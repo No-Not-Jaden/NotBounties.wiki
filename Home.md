@@ -1,7 +1,7 @@
 Welcome to the NotBounties wiki!
 
 # Installation
-The plugin is ready to go out of the box! Just download the jar file from [Spigot](https://www.spigotmc.org/resources/notbounties.104484/) and drop it in your plugins folder. 
+The plugin is ready to go out of the box! Just download the jar file from [Spigot](https://www.spigotmc.org/resources/notbounties.104484/) and drop it in your plugins folder. If you are using WorldGuard, you must restart your server for NotBounties to work correctly.
 ## Currency Setup
 If you are using Vault, NotBounties will automatically hook into it, otherwise, the default currency is diamonds. If you want to use another currency, do `/bounty currency` in-game to set it up. For more information on a custom currency, see [Currency and Number Formatting](https://github.com/No-Not-Jaden/NotBounties/wiki/Currency-and-Number-Formatting).
 ## Customization
