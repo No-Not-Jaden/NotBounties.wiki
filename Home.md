@@ -15,4 +15,5 @@ There are many features that can be customized to make your server stand out fro
 ***
 
 # Additional Help
-Join the [discord server](https://discord.gg/zEsUzwYEx7) for personalized help from the plugin creator himself! 
+- View the [FAQ](https://github.com/No-Not-Jaden/NotBounties/wiki/FAQ) page.
+- Join the [discord server](https://discord.gg/zEsUzwYEx7) for personalized help from the plugin creator himself! 
