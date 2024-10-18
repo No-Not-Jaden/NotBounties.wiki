@@ -14,7 +14,7 @@ In versions below 1.18, the spyglass is switched with a tripwire hook. In versio
 After you have an empty tracker, you can obtain a bounty tracker in 3 ways:
 1. Crafting a bounty tracker with 1 empty tracker and 1 player head. (`craft-tracker: true`)
 2. Clicking on a placed bounty poster in an item frame. (`poster-tracking: true`)
-3. Using the bounty tracker command while holding an empty tracker. (`write-empty-trackers: true`)
+3. Using the bounty tracker command `/bounty tracker (player)` while holding an empty tracker. (`write-empty-trackers: true`)
 
 After the bounty has been claimed, the tracker will reset to an empty tracker (`reset-removed-trackers: true`). You can manually turn a bounty tracker into an empty tracker by throwing it into a filled cauldron (`wash-trackers: true`).
 # Commands
