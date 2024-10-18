@@ -3,7 +3,7 @@
 
 The bounty tracker feature allows players to track players with bounties using a special compass. This compass will show the direction of the player with optional additional information like world, coordinates, or distance. 
 # Obtaining a Tracker
-Empty trackers can be obtained by crafting them or through a command. In the default config (`give-own: false`), only admins can use the command. Empty trackers are the base component for creating a bounty tracker. 
+Empty trackers can be obtained by crafting them or through the command: `/bounty tracker empty`. In the default config (`give-own: false`), only admins can use this command. Empty trackers are the base component for creating a bounty tracker. 
 
 This is the recipe to craft a bounty tracker in Minecraft versions above 1.17
 
