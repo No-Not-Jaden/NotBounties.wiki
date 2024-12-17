@@ -29,7 +29,8 @@ dependencies {
 }
 ```
 # Usage
-This is a very brief overview. If you have any questions, reach out to the developer on [Discord](https://discord.gg/zEsUzwYEx7)
+This is a very brief overview. If you have any questions, reach out to the developer on [Discord](https://discord.gg/zEsUzwYEx7).
+An example plugin with the following items can be found [here](https://github.com/No-Not-Jaden/NotBountiesAPITest)
 ## Events
 Here are the events that can be used along with their methods
 ### [BountySetEvent](https://github.com/No-Not-Jaden/NotBounties/blob/master/src/main/java/me/jadenp/notbounties/bountyEvents/BountySetEvent.java)
