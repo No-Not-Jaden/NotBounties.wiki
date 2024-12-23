@@ -91,8 +91,12 @@ You can modify other aspects of the custom item than just the type.
 `lore: [list]` will change the lore of the item. The replacements work the same as the name.
 ### Enchanted
 `enchanted: <true/false>` will make the item enchanted.
+### Color
+`color: <color>` will change the color of the item if possible. For example, changing the color of a potion, leather armor, or the tip of a tipped arrow. Replace `<color>` with hex (`#RRGGBB`), RGB (`R G B` or `R,G,B`), or a color name from [this list](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Color.html)
 ### Hide NBT
 `hide-nbt: <true/false>` will hide NBT data from being shown on the item.
+### Hide Tooltip
+`hide-tooltip: <true/false>` will hide everything when hovering over the item. No item name, no lore, not even an empty box. Minecraft version must be 1.20.5 or later.
 ## Commands
 Commands can be used as actions for a custom item when it is clicked. `{player}` will be replaced by the player who clicked the item.
 ```yaml
