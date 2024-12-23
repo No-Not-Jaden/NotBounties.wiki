@@ -90,6 +90,7 @@ You can modify other aspects of the custom item than just the type.
 - `{amount}` will be replaced with the value you are sorting by in the GUI. 
 - `{tax}` will be replaced with the bounty tax. 
 - `{amount_tax}` will be replaced with {amount} * bounty tax. 
+- `{player1}` will be replaced with the current player in the GUI.
 
 In all GUIs, you can use [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) placeholders.
 ### Lore
