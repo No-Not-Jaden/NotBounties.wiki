@@ -86,7 +86,11 @@ You can modify other aspects of the custom item than just the type.
 ### Custom Model Data
 `custom-model-data: <#>` will attach custom model data to an item. This is useful for resource packs.
 ### Name
-`name: <text>` will change the display name of the item. `{amount}` will be replaced with the value you are sorting by in the GUI. `{amount_tax}` will be replaced with {amount} * bounty tax. Placeholders can be used too if [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) is installed.
+`name: <text>` will change the display name of the item. If you are using this custom item in the price-select or a confirmation GUI, you can use the following placeholders:
+- `{amount}` will be replaced with the value you are sorting by in the GUI. 
+- `{tax}` will be replaced with the bounty tax. 
+- `{amount_tax}` will be replaced with {amount} * bounty tax. 
+In all GUIs, you can use [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) placeholders.
 ### Lore
 `lore: [list]` will change the lore of the item. The replacements work the same as the name.
 ### Enchanted
