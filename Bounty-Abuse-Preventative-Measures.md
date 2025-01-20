@@ -96,12 +96,15 @@ teams:
     land-ally: false
 ```
 ## Bullying Specific Players
-Bullying specific players is hard to mitigate, and the easiest solution is to have a good moderation team. NotBounties can help prevent bullying with bounties with a few config options. First, the 'grace-period' option under the 'immunity' configuration section allows a grace period to be set after a bounty has been claimed. Increasing this will prevent someone from claiming too many bounties on the same person.
+Bullying specific players is hard to mitigate, and the easiest solution is to have a good moderation team. NotBounties can help prevent bullying with bounties with a few config options.
+### Grace Period
+First, the 'grace-period' option under the 'immunity' configuration section allows a grace period to be set after a bounty has been claimed. Increasing this will prevent someone from claiming too many bounties on the same person.
 ```yaml
 immunity:
   # in SECONDS how long before a player can set a bounty on a player that was just killed with a bounty
   grace-period: 10
 ```
+### PVP & Bounty Claiming Restrictions
 Second, restricting where bounties can be claimed can give players safe places to hang around. If you have [WorldGuard](https://dev.bukkit.org/projects/worldguard) on your server, you can set the region flag `claim-bounties` to restrict bounty claiming. 
 
 Alternatively, the `pvp-restrictions` option goes a step further by preventing players without bounties from PVPing in certain worlds. The main feature requires players to spend money on a bounty before they can hurt anyone. There is also a combat logging feature to stop players from logging out before getting killed. 
@@ -129,6 +132,7 @@ pvp-restrictions:
     # send the combat-tag and combat-safe messages when they are tagged
     send-message: false
 ```
+### Limit Bounties
 Third, the `max-setters` option limits the amount of people who can set a bounty on a single person. This is useful if multiple people are ganging up on a single person. The downside to this option is that players can bypass this by sending currency to a single person to set a bounty, and this option limits the usage of bounties.
 ```yaml
 # limit bounties to a max number of setters - other players can't set a bounty on a player if the maximum has been hit - (-1) to disable
