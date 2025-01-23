@@ -3,7 +3,7 @@
 
 The wanted tags feature displays extra tags above a player's head when they reach a certain bounty. By default, this will display a player's bounty, but it can be changed to whatever you want.
 # Placeholder
-The placeholder `%notbounties_wanted%` will return the same text that is on the tag whether the feature is enabled or not. If you want to use an existing tags plugin, you can use this placeholder along with [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/).
+The placeholder `%notbounties_wanted%` will return the same text that is on the tag whether the feature is enabled or not. If you want to use an existing tags plugin, you can use this placeholder along with [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/). If you want to setup wanted tags with the TAB plugin, then you will need to use this placeholder. See [Setup with TAB](https://github.com/No-Not-Jaden/NotBounties/wiki/Wanted-Tags/#setup-with-tab).
 # Configuration
 All of the options to control this feature are in the [config.yml](https://github.com/No-Not-Jaden/NotBounties/blob/master/src/main/resources/config.yml) file under the configuration section `wanted-tag`. To disable this feature, set `enabled` to false.
 ## Offset
@@ -36,6 +36,26 @@ The `level` section allows you to add different text depending on how high the b
     5000: '&4☠☠☠ '
 ```
 ***
+
+# Setup with [TAB](https://www.spigotmc.org/resources/tab-1-5-1-21-4.57806/)
+If you don't want to use NotBounties' methods of displaying this tag, you can use the placeholder with a nametag plugin like TAB. This section will walk you through setting up the wanted tag to be displayed with the TAB plugin. This only works for Minecraft versions 1.20.3 and greater. If you want to use an earlier version, you must install an earlier version of TAB before [unlimited name tags were removed](https://gist.github.com/NEZNAMY/f4cabf2fd9251a836b5eb877720dee5c), and use the placeholder with that feature.
+1. Disable wanted tags in the NotBounties config. Under the `wanted-tag` configuration section, set the `enabled` option to false.
+2. Install [TAB](https://www.spigotmc.org/resources/tab-1-5-1-21-4.57806/) and [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)
+3. Restart your server to load the new plugins.
+4. In TAB's config.yml, find the `belowname-objective` section. Set `enabled` to true, `fancy-value` to %notbounties_wanted%, and `title` to ''.
+```yaml
+belowname-objective:
+  enabled: true
+  disable-condition: '%world%=disabledworld'
+  fancy-value-default: NPC
+  fancy-value: '%notbounties_wanted%'
+  value: '%health%'
+  title: ''
+```
+There is more information about this TAB feature [here](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname).
+5. Reload TAB with `/tab reload`
+
+You should now see the wanted tag below player's names. If you don't see it, they may not have a bounty over the [min-bounty](https://github.com/No-Not-Jaden/NotBounties/wiki/Wanted-Tags/#minimum-bounty). I recommend playing around with the TAB configuration to get it looking how you want it to.
 
 # Related Pages
 * [config.yml](https://github.com/No-Not-Jaden/NotBounties/blob/master/src/main/resources/config.yml)
