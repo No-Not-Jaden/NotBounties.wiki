@@ -53,6 +53,7 @@ belowname-objective:
   title: ''
 ```
 There is more information about this TAB feature [here](https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname).
+
 5. Reload TAB with `/tab reload`
 
 You should now see the wanted tag below player's names. If you don't see it, they may not have a bounty over the [min-bounty](https://github.com/No-Not-Jaden/NotBounties/wiki/Wanted-Tags/#minimum-bounty). I recommend playing around with the TAB configuration to get it looking how you want it to.
