@@ -32,6 +32,11 @@ The second command can only be run by players with the `notbounties.admin` permi
 To use all tracker features, the players must have the `notbounties.tracker` permission which is given to them by default.
 # Configuration
 All options for this feature are under the `bounty-tracker` configuration section. To disable this feature, set `enabled` to false.
+## Minimum Bounty
+The `minimum-bounty` option sets the minimum required bounty amount to get a tracker for a player.
+```yaml
+  minimum-bounty: 10
+```
 ## Give Own
 The `give-own` option allows players to give themselves their own bounty tracker. They will be able to use the command `/bounty tracker (player)` to receive a free compass tracker. 
 ```yaml
