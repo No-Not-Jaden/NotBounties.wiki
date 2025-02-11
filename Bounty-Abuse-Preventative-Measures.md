@@ -133,8 +133,11 @@ pvp-restrictions:
     send-message: false
 ```
 ### Limit Bounties
-Third, the `max-setters` option limits the amount of people who can set a bounty on a single person. This is useful if multiple people are ganging up on a single person. The downside to this option is that players can bypass this by sending currency to a single person to set a bounty, and this option limits the usage of bounties.
+Third, the `max-setters` option limits the amount of people who can set a bounty on a single person. This is useful if multiple people are ganging up on a single person. The downside to this option is that players can bypass this by sending currency to a single person to set a bounty, and this option limits the usage of bounties. On the other hand, you can use the `maximum-bounty` to limit the maximum amount of currency that can be bountied on a player.
 ```yaml
+# maximum amount of currency a bounty can be - set to -1 to disable
+maximum-bounty: -1
+...
 # limit bounties to a max number of setters - other players can't set a bounty on a player if the maximum has been hit - (-1) to disable
 max-setters: -1
 ```
