@@ -17,6 +17,13 @@ The amount of currency that is set on a player every time they murder someone ca
 ```yaml
   bounty-increase: 10
 ```
+## Multiplicative
+The `multiplicative` option controls if the bounty increase is scalar or linear. If this is set to false, the value in `bounty-increase` will be added to the murderer's bounty. If this is set to true, the value in `bounty-increase` will be multiplied by the murderer's current bounty and added to it. If the murderer doesn't have a bounty, the minimum-bounty is used.
+```yaml
+    # whether the bounty-increase represents the percent of the current bounty added, or a flat number.
+    # if the multiplicative is set to true, and the current bounty is 0, the bounty will be set to the min-bounty.
+    multiplicative: false
+```
 ## Exclude Claiming
 The `exclude-claiming` option controls whether murder bounties will be placed on players claiming other bounties. 
 ```yaml
