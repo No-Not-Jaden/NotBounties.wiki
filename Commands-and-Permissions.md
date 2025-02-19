@@ -38,4 +38,3 @@ Other permissions
 - notbounties.immune - is immune from having bounties placed on them
 - notbounties.tracker - allows players to use the bounty tracker (default true)
 - notbounties.player - all of the basic player permissions
-- notbounties.basic - use help, tutorial, and broadcast commands
