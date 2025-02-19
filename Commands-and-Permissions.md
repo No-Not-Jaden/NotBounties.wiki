@@ -4,8 +4,8 @@
 - `/bounty check (player)` - _Checks a bounty._ notbounties.view
 - `/bounty list` - _Lists all bounties._ notbounties.view
 - `/bounty` - _Opens bounty GUI._ notbounties.view
-- `/bounty top (all/kills/claimed/deaths/set/immunity/current) <list>` - _Lists the top 10 players with the respective stats._ notbounties.view
-- `/bounty stat (all/kills/claimed/deaths/set/immunity/current)` - _View your bounty stats._ notbounties.view
+- `/bounty top (all/kills/claimed/deaths/set/immunity/current) <list>` - _Lists the top 10 players with the respective stats._ notbounties.stats
+- `/bounty stat (all/kills/claimed/deaths/set/immunity/current)` - _View your bounty stats._ notbounties.stats
 - `/bounty (player) (amount)` - _Adds a bounty to a player._ notbounties.set
 - `/bounty set` - _Opens bounty-set GUI._ notbounties.set
 - `/bounty buy` - _Buy your own bounty._ notbounties.buyown
