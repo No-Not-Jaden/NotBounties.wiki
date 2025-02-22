@@ -1,5 +1,4 @@
 Bounty posters are custom maps that show a player's skin and their bounty
-![Example image of a bounty poster](https://i.imgur.com/IytLGx3.png)
 # Usage
 Admins can obtain bounty posters with the command `/bounty poster (player)` or `/bounty poster (player) (receiver)` to give someone else a poster. This will generate a map with the player's face on it and their bounty. 
 # Customization
