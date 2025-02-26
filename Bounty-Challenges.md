@@ -102,7 +102,7 @@ This is an example of a fully configured challenge for the `claim` challenge:
 ```
 More detail on the configuration can be seen below
 ### Challenge Type
-The configuration section specifies which challenge is being configured. In the example above, `claim` is the challenge being configured. The configuration section names are in parenthesis where the challenge types are listed. For a custom challenge, see [below]()
+The configuration section specifies which challenge is being configured. In the example above, `claim` is the challenge being configured. The configuration section names are in parenthesis where the challenge types are listed. For a custom challenge, see [below](https://github.com/No-Not-Jaden/NotBounties/wiki/Bounty-Challenges#custom-challenges)
 ### Item and Bedrock Item
 The `item` and `bedrock-item` sections allows you to create a display item and component for this challenge that shows up in the java and bedrock GUI. It is basically the same as [configuring a custom item in the gui.yml file](https://github.com/No-Not-Jaden/NotBounties/wiki/Custom-GUI#creating-custom-items) for the java item, and [configuring a component in the bedrock-gui.yml file](https://github.com/No-Not-Jaden/NotBounties/wiki/Custom-Bedrock-GUI#custom-components) for the bedrock component. The only difference is that any text (name/lore) will be configured in a different area.
 ```yaml
@@ -175,7 +175,7 @@ The `variations` section control how many actions are required to complete the c
     #  - 9
 ```
 ### Commands
-The `commands` section holds commands that will be run when the player completes the challenge. This is where the rewards are given to the player. [Action Commands](https://github.com/No-Not-Jaden/NotBounties/wiki/Action-Commands) can be used here along with the [{x} and {reward}]() placeholders. The {challenge} placeholder is exclusive to this section and will be replaced with the title of the challenge which is the first line of the `completed` list. 
+The `commands` section holds commands that will be run when the player completes the challenge. This is where the rewards are given to the player. [Action Commands](https://github.com/No-Not-Jaden/NotBounties/wiki/Action-Commands) can be used here along with the [{x} and {reward}](https://github.com/No-Not-Jaden/NotBounties/wiki/Bounty-Challenges#in-progress-and-completed-text) placeholders. The {challenge} placeholder is exclusive to this section and will be replaced with the title of the challenge which is the first line of the `completed` list. 
 
 ```yaml
     commands:
