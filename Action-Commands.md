@@ -82,6 +82,7 @@ Here are a few GUI specific actions **GUI Only**
 Commands can check a couple of conditional values before executing. You can use none, one, or multiple in the same line.
 * **Bounty Amount** - Starting a command with `>(amount)` or `<(amount)` will check if the claimed bounty is greater than or less than the value before executing.
 * **Permission Nodes** - Starting a command with `@(player/killer)permission` or `!@(player/killer)permission` will check if the player or killer has or doesn't have a permission node before executing. `@permission` and `!@permission` work too for just the player.
+* **Placeholders** - (Must have PlaceholderAPI) Starting a command with `~player(%placeholder% operator value)` or `~killer(%placeholder% operator value)` will compare a placeholder with a value before running the command. `%placeholder%` is the placeholder from PlaceholderAPI that you want to use. `value` is the value that you are comparing with the placeholder. `operator` compares the placeholder and value. (!=,=,>=,<=,>,<). Examples include `%nottokens_tokens% != 0` and `%Advancements_nether/return_to_sender% = true`
 ```yaml
 # bounty claim commands example
 bounty-claim-commands:
