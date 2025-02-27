@@ -1,5 +1,7 @@
 # Dependency
 Replace `version` with the most recent [release](https://github.com/No-Not-Jaden/NotBounties/releases)
+
+![Release](https://jitpack.io/v/No-Not-Jaden/NotBounties.svg)
 ## Maven
 ```xml
 <repository>
