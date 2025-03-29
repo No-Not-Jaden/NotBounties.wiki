@@ -48,53 +48,20 @@ The final way to prevent claiming friends' bounties is to deny claiming when pla
 4. BetterTeams hook to check if players are on the same team or allied with another team
 5. KingdomsX hook to check if the players are in the same town, nation, or are in allied nations
 6. Lands hook to check if the players are in the same land, nation, or are in an allied land or nation
+7. SaberFactions & FactionsUUID hook to check if the players are in the same faction or are in an allied faction
+8. SuperiorSkyblock2 hook to check if the players are island memebers
+9. SimpleClans hook to check if the players are in the same clan or are in an allied clan
 
-Feel free to suggest additional plugins for NotBounties to hook into in the [discord](https://discord.gg/zEsUzwYEx7). The downside of this option is that most of the time players can bypass this restriction by leaving the team and rejoining after the bounty has been claimed.
+Feel free to suggest additional plugins for NotBounties to hook into in the [discord](https://discord.gg/zEsUzwYEx7). Now, even if you are using one of these integrations, players can still leave and rejoin teams to claim bounties. To stop this, you can add the leave and join commands to the `blocked-bounty-commands` section in the config to stop players with bounties from changing their team.
 ```yaml
-# allow players on the same team claim each-other's bounties
-teams:
-  # claim if on the same scoreboard team
-  # some plugins use scoreboard teams, so disabling this may break claiming bounties
-  scoreboard-claim: true
-  # players with the same placeholder result will not be able to claim each other's bounties (Must have PlaceholderAPI installed)
-  # ex: '%luckperms_prefix%' would prevent anyone with the same prefix from killing each other
-  placeholder: ''
-  # <===> BetterTeams <===>
-  better-teams:
-    # claim if on the same BetterTeams team
-    team: false
-    # claim if allied with each other's BetterTeams team
-    ally: false
-  # <===> TownyAdvanced <===>
-  towny-advanced:
-    # claim if in the same nation
-    nation: false
-    # claim if in the same town
-    town: false
-    # claim if nations are allied
-    ally: false
-  # <===> KingdomsX <===>
-  kingdoms-x:
-    # claim if in the same nation
-    nation: false
-    # claim if nations are allied
-    nation-ally: false
-    # claim if in the same kingdom
-    kingdom: false
-    # claim if kingdoms are allied
-    kingdom-ally: false
-  # <===> Lands <===>
-  # The claim_bounty flag can be used
-  lands:
-    # claim if in the same nation
-    nation: false
-    # claim if nations are allied
-    nation-ally: false
-    # claim if they are trusted in each other's lands
-    land: false
-    # claim if lands are allied
-    land-ally: false
+# blocks commands if they start with the following text
+blocked-bounty-commands:
+  - 'teamPlugin leave'
+  - 'teamPlugin join'
 ```
+
+If you know that bounties are being claimed by alt accounts, then you should disable `same-ip-claim` in the config.
+
 ## Bullying Specific Players
 Bullying specific players is hard to mitigate, and the easiest solution is to have a good moderation team. NotBounties can help prevent bullying with bounties with a few config options.
 ### Grace Period
