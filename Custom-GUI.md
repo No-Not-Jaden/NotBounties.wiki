@@ -24,6 +24,12 @@ The other GUIs sort the same way as the leaderboard GUI but by [immunity](https:
 * [2] Older bounties at top
 * [3] Alphabetically 'A' at top
 * [4] Reverse alphabetically 'Z' at top
+## Inventory Type
+The `inventory-type` option controls the number and position of slots in the inventory. The common ones are CHEST, HOPPER, and DROPPER. All the inventory types can be viewed [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/inventory/InventoryType.html).
+```yaml
+  # What type of inventory this GUI has
+  inventory-type: CHEST
+```
 ## Size
 The `size` option refers to how many slots are in your GUI. A regular chest has 27 slots, and a double chest has 54 slots. Multiples of 9 look the best.
 ```yaml
@@ -65,6 +71,12 @@ The `head-lore` option refers to the lore of the player head items in the GUI. T
     - '&4&oKill this player to'
     - '&4&oreceive this reward'
     - '&7<&m                        &7>'
+```
+## Custom Model Data for Heads
+The `custom-model-data` option controls the custom model data applied to the selectable player heads in the GUI. This option is not applied to any [custom items](https://github.com/No-Not-Jaden/NotBounties/wiki/Custom-GUI#creating-custom-items). They have their own custom model data option.  
+```yaml
+  # if you want to apply custom model data to the heads
+  custom-model-data: 334113539
 ```
 ## Layout
 The `layout` option is where all of the custom items are used. For each new custom item, add a new section. The example uses numbers, but any text can be used. Under this, add 2 new options called `item` and `slot`. The item is the identifier for the custom item, and the slot corresponds to the position in the GUI. For a more detailed explanation, look at [Using Custom Items](https://github.com/No-Not-Jaden/NotBounties/wiki/Custom-GUI#using-custom-items).
