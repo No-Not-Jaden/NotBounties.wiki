@@ -1,5 +1,12 @@
 # How do I make operators/admins not immune to bounties?
 This usually happens when players have the `*` permission which gives them all permissions including `notbounties.immune`. The best practice is to not use the `*` permission and give admins permissions manually. NotBounties has just `notbounties.admin` for admin permissions. The downside is that it can take a lot of time to set up. **For a quick fix, you can add the `notbounties.immune` permission to the admins in your permissions manager and set it to false to override the value.**
+
+If you are using *LuckPerms*, you can check the permission with this command: `/lp user (username) permission check notbounties.immune`
+
+<img width="907" height="251" alt="Luckperms Permission Check" src="https://github.com/user-attachments/assets/b913feaf-6f8d-4233-8b17-77ee539eb819" />
+
+This shows that the player inherits the permission from the `*` in the `admin` group. For this specific scenario, it can be fixed using the `/lp group admin permission set notbounties.immune false` command. You will want to replace "admin" with the group name found from  the previous command. After running this command, you can run the permission check command again to see if it worked. You should now see "Result: false".
+
 # I got an error about bad YAML formatting, how do I fix it?
 This error means you've violated some rules for the yml files. Usually a long error message will be sent along with the plugin error that tells you where in the file the configuration is broken. Alternatively, you can use sites like [yamlchecker](https://yamlchecker.com/) to tell you what is wrong. Once you've fixed everything, save the file and reload the plugin.
 
