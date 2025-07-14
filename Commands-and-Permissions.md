@@ -1,3 +1,21 @@
+## Quick Setup
+All players will have the required permissions by default. For most servers, all you need to do is give admins the `notbounties.admin` permission to manage other players' bounties.
+## Default Permissions
+By default, players will have the `notbounties.player` permission which grants the following children permissions:
+- `notbounties.set`
+- `notbounties.view`
+- `notbounties.buyown`
+- `notbounties.buyimmunity`
+- `notbounties.removeimmunity`
+- `notbounties.tracker`
+- `notbounties.whitelist`
+- `notbounties.basic`
+- `notbounties.challenges`
+- `notbounties.stats`
+
+This should be everything the players need to use the plugin. *Note: Some of the permissions do not do anything unless their feature is enabled in the config*
+
+## Commands and Their Permissions
 - `/bounty help` - _Shows available commands._ notbounties.basic
 - `/bounty bdc` - _Toggles the bounty broadcast message._ notbounties.basic
 - `/bounty tutorial` - _Shows tutorial in chat._ notbounties.basic
@@ -11,6 +29,9 @@
 - `/bounty buy` - _Buy your own bounty._ notbounties.buyown
 - `/bounty immunity (price)` - _Buy immunity to bounties under a certain price. Do not need (price) if permanent immunity is enabled._ notbounties.buyimmunity
 - `/bounty immunity remove` - _Removes purchased immunity from yourself._ notbounties.removeimmunity
+- `/bounty hunt` - _Starts a bounty hunt._ notbounties.hunt.start
+- `/bounty hunt join (player)` - _Joins a bounty hunt._ notbounties.hunt.participate
+- `/bounty hunt leave (player)` - _Leaves a bounty hunt._ notbounties.hunt.participate
 - `/bounty immunity remove (player)` - _Removes purchased immunity from a player._ notbounties.admin
 - `/bounty remove (player)` - _Removes all bounties from a player._ notbounties.admin
 - `/bounty remove (player) from (setter)` - _Removes a specific bounty put on a player._ notbounties.admin
@@ -33,8 +54,13 @@
 
 - `/bountyadmin (player) <args>` - _Runs a bounty command for the player with admin permissions. <args> is the arguments for the command. e.g. /bountyadmin Not_Jaden immunity remove_ notbounties.admin
 
-Other permissions
+## Other permissions
 
 - notbounties.immune - is immune from having bounties placed on them
+- notbounties.immunity.murder - is immune from murder bounties
+- notbounties.immunity.random - is immune from random bounties
+- notbounties.immunity.timed - is immune from timed bounties
 - notbounties.tracker - allows players to use the bounty tracker (default true)
 - notbounties.player - all of the basic player permissions
+
+*Note: Immunity permissions must be enabled in the settings/immunity.yml file. If anyone has the `*` permission, they may become immune to bounties. [See here to fix](https://github.com/No-Not-Jaden/NotBounties/wiki/FAQ#how-do-i-make-operatorsadmins-not-immune-to-bounties)*
