@@ -1,5 +1,5 @@
 # Overview
-If you are looking for commands that players can execute, see [Commands and Permissions](https://github.com/No-Not-Jaden/NotBounties/wiki/Commands-and-Permissions)
+If you are looking for commands that players can execute, see [Commands and Permissions](https://github.com/No-Not-Jaden/NotBounties/wiki/Commands-and-Permissions).
 Action commands are a useful tool to do way more than just a static command. Action commands can be used in bounty claim commands, GUI custom item commands, and big bounty commands. 
 # Placeholders
 * `{player}` is replaced with the name of the player whose bounty was claimed and died
