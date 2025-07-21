@@ -79,3 +79,18 @@ The name of the server when setting bounties can be changed with the `console-bo
 ```yaml
   console-bounty-name: Sheriff
 ```
+# Expire Time
+`expire-time` controls how long until auto bounties expire measured in days. This is separate from the bounty-expire section in the config.yml.
+```yaml
+# The number of days until auto bounties expire.
+# Overrides the bounty-expire value in config.yml unless expire-time is set to -1.
+# -2 will disable expiration no matter the value of bounty-expire
+expire-time: -1
+```
+# Override Immunity
+`override-immunity` controls if auto bounties will override a player's immunity.
+```yaml
+# Players with immunity will be able to have bounties set on them by auto bounties.
+# This does not override the permission-specific immunities like notbounties.immunity.murder
+override-immunity: true
+```
