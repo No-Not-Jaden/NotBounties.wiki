@@ -6,6 +6,8 @@ The bounty board uses [bounty posters](https://github.com/No-Not-Jaden/NotBounti
 All commands for bounty boards must be used in-game.
 ## Creating a Bounty Board
 Do `/bounty board` to create a new bounty board. This will prompt you to punch a block you want the bounty board on. After punching a block, a bounty board will appear in the next couple of seconds. Using this command will also tell you what rank this bounty board will be. This is the rank of the bounty. By default, it is sorted by the highest rewards in the lowest ranks but can be changed in the config shown in a further section [below](https://github.com/No-Not-Jaden/NotBounties/wiki/Bounty-Board#sort-type). The next rank of a bounty board can be overridden with the command `/bounty board (rank)`. This would be useful if you are creating bounty boards in different locations and want multiple rank 1 bounties.
+![Bounty Board](https://github.com/user-attachments/assets/9d5f0c96-babf-4925-9633-c3265a35c2ef)
+
 ## Removing a Bounty Board
 You can remove specific bounty boards with the command `/bounty board remove`. This will allow you to right-click a bounty board to remove it.
 ## Removing **All** Bounty Boards
