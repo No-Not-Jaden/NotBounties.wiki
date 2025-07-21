@@ -18,7 +18,7 @@ This should be everything the players need to use the plugin. *Note: Some of the
 ## Commands and Their Permissions
 You can view which commands you have access to with the `/bounty help` command. 
 
-(optional) <required>
+`(optional) <required>`
 ### notbounties.basic
 Helpful commands for using the plugin.
 - `/bounty help` - _Shows available commands._ 
