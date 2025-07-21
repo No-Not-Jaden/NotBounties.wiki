@@ -5,7 +5,7 @@ The wanted tags feature displays extra tags above a player's head when they reac
 # Placeholder
 The placeholder `%notbounties_wanted%` will return the same text that is on the tag whether the feature is enabled or not. If you want to use an existing tags plugin, you can use this placeholder along with [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/). If you want to setup wanted tags with the TAB plugin, then you will need to use this placeholder. See [Setup with TAB](https://github.com/No-Not-Jaden/NotBounties/wiki/Wanted-Tags/#setup-with-tab).
 # Configuration
-All of the options to control this feature are in the [config.yml](https://github.com/No-Not-Jaden/NotBounties/blob/master/src/main/resources/config.yml) file under the configuration section `wanted-tag`. To disable this feature, set `enabled` to false.
+All of the options to control this feature are in the [settings/display.yml](https://github.com/No-Not-Jaden/NotBounties/blob/master/src/main/resources/settings/display.yml) file under the configuration section `wanted-tag`. To disable this feature, set `enabled` to false.
 ## Offset
 The `offset` option controls how far the tag is above the player's head. It is measured in blocks. If you have other tags, you can change this offset to be above them.
 ```yaml
@@ -25,6 +25,26 @@ The `min-bounty` option controls the threshold that bounties need to cross for a
 The `hide-when-sneaking` option controls whether the wanted tag is removed when a player is sneaking. With this disabled, players won't be able to hide without their wanted tag showing.
 ```yaml
   hide-when-sneaking: true
+```
+### Hide When Moving
+The `hide-when-moving` option controls whether the wanted tag is removed when a player is moving. Sometimes there is desync from the tag position and the player when they are moving. It's up to your preferences whether you are ok with that or not.
+```yaml
+  hide-when-moving: false
+```
+### Text Update Interval
+The `text-update-interval` option controls the time between updates for the text in milliseconds. The text only updates when the configuration is changed or the player's bounty is changed, so this doesn't need to be a low number.
+```yaml
+  text-update-interval: 2000
+```
+### Visibility Update Interval
+The `visibility-update-interval` option controls the time between updates for the visibility in milliseconds. The visibility will change if the player goes invisible or hides the tag with one of the above options. 
+```yaml
+  visibility-update-interval: 150
+```
+### Show Own
+The `show-own` option controls whether you can see your own wanted tag or not. Your own tag will look like it lags behind you when you move.
+```yaml
+show-own: false
 ```
 ## Level
 The `level` section allows you to add different text depending on how high the bounty is. You must include {level} in the `text` for this to show up. You can add as many levels as you want; follow the pattern with `(amount):'(text)'`. You cannot use decimal values here. In the default configuration shown below, bounties below 1000 and above the `min-bounty` option will have no level text. Bounties equal to or above 1000 will have one skull. Bounties equal to or above 2500 will have two skulls, and so on.
