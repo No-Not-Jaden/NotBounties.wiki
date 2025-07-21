@@ -16,7 +16,9 @@ By default, players will have the `notbounties.player` permission which grants t
 This should be everything the players need to use the plugin. *Note: Some of the permissions do not do anything unless their feature is enabled in the config*
 
 ## Commands and Their Permissions
-You can view which commands you have access to with the `/bounty help` command.
+You can view which commands you have access to with the `/bounty help` command. 
+
+(optional) <required>
 ### notbounties.basic
 Helpful commands for using the plugin.
 - `/bounty help` - _Shows available commands._ 
