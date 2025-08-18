@@ -95,7 +95,7 @@ Commands to manage bounties.
 - notbounties.player - all of the basic player permissions (default true)
 
 ### Bounty Item Permissions
-Setting these permissions to true override their corresponding config option. e.g. Giving a player `notbounties.washposter` permission will allow them to wash a poster even if the `wash-poster` option is disabled in display.yml. If `wash-poster` is enabled, this permission does nothing.
+Setting these permissions to true override their corresponding config option. By default, all of these are false. e.g. Giving a player `notbounties.washposter` permission will allow them to wash a poster even if the `wash-poster` option is disabled in display.yml. If `wash-poster` is enabled, this permission does nothing.
 - notbounties.spawntracker - Allows the use of the admin command to spawn a tracker.
 - notbounties.writeemptytracker - Allows the player to write a bounty to an empty tracker using the admin command.
 - notbounties.washtracker - Allows the player to throw a tracker in a filled cauldron to get an empty tracker.
