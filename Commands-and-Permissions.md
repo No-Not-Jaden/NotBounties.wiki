@@ -85,7 +85,7 @@ Commands to manage bounties.
 - `/bounty unpause` - _Unpauses the plugin's operation_
 - `/bounty cleanEntities <radius>` - _Removes any nearby stuck bounty entities (like a floating wanted tag)_
 
-## Other permissions
+## Other Permissions
 
 - notbounties.immune - is immune from having bounties placed on them
 - notbounties.immunity.murder - is immune from murder bounties
@@ -93,5 +93,16 @@ Commands to manage bounties.
 - notbounties.immunity.timed - is immune from timed bounties
 - notbounties.tracker - allows players to use the bounty tracker (default true)
 - notbounties.player - all of the basic player permissions (default true)
+
+### Bounty Item Permissions
+Setting these permissions to true override their corresponding config option. e.g. Giving a player `notbounties.washposter` permission will allow them to wash a poster even if the `wash-poster` option is disabled in display.yml. If `wash-poster` is enabled, this permission does nothing.
+- notbounties.spawntracker - Allows the use of the admin command to spawn a tracker.
+- notbounties.writeemptytracker - Allows the player to write a bounty to an empty tracker using the admin command.
+- notbounties.washtracker - Allows the player to throw a tracker in a filled cauldron to get an empty tracker.
+- notbounties.crafttracker - Allows the player to craft an empty tracker with a player head.
+- notbounties.postertracking - Allows the player to click a poster with an empty tracker to track that bounty.
+- notbounties.spawnposter - Allows the use of the admin command to spawn a poster.
+- notbounties.washposter - Allows the player to throw a poster in a filled cauldron to get an empty map.
+- notbounties.craftposter - Allows the player to craft an empty map with a player head.
 
 *Note: Immunity permissions must be enabled in the settings/immunity.yml file. If anyone has the `*` permission, they may become immune to bounties. [See here to fix](https://github.com/No-Not-Jaden/NotBounties/wiki/FAQ#how-do-i-make-operatorsadmins-not-immune-to-bounties)*
