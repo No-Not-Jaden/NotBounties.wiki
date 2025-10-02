@@ -73,6 +73,12 @@ immunity:
 ```
 ### PVP & Bounty Claiming Restrictions
 Second, restricting where bounties can be claimed can give players safe places to hang around. If you have [WorldGuard](https://dev.bukkit.org/projects/worldguard) on your server, you can set the region flag `claim-bounties` to restrict bounty claiming. 
+Other custom WorldGuard flags include:
+- `bounty-entry` - Controls if players with a bounty can enter a region.
+- `bounty-exit` - Controls if players with a bounty can exit a region.
+- `bounty-teleport-exit` - Controls if a player with a bounty can exit a region via teleportation.
+- `bounty-pvp-rule` - Controls the pvp in the region. (Same functionality as the rule option below)
+- `bounty-combat-log-time` - Controls the combat log timer in the region. (Same functionality of the combat-logging time option below)
 
 Alternatively, the `pvp-restrictions` option goes a step further by preventing players without bounties from PVPing in certain worlds. The main feature requires players to spend money on a bounty before they can hurt anyone. There is also a combat logging feature to stop players from logging out before getting killed. 
 ```yaml
