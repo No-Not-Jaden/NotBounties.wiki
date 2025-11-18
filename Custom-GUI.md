@@ -1,6 +1,6 @@
 The GUI is completely customizable in the [gui.yml](https://github.com/No-Not-Jaden/NotBounties/blob/master/src/main/resources/gui.yml) file.
 # GUI Settings
-Scrolling down past the `custom-items` config section, there will be config sections for GUI names like `bounty-gui` or `select-price`. There are a variety of options to change how these GUIs function.
+Scrolling down past the `custom-items` config section (more about this later), there will be config sections for GUI names like `bounty-gui` or `select-price`. There are a variety of options to change how these GUIs function.
 ## Sort Type
 When players are being represented in the GUI, their heads will be displayed. The order of these heads depends on the sort type. `sort-type` accepts either numbers 0-3 for the bounty gui or 1-4 for everything else.
 ```yaml
