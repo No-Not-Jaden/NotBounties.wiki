@@ -44,10 +44,12 @@ Set a bounty.
 ### notbounties.removeimmunity
 - `/bounty immunity remove` - _Removes purchased immunity from yourself._ 
 ### notbounties.hunt.start
-- `/bounty hunt` - _Starts a bounty hunt._ 
+- `/bounty hunt` - _Starts a bounty hunt with the GUI._ 
+- `/bounty hunt (player) (time)` - _Starts a bounty hunt._ 
 ### notbounties.hunt.participate
 - `/bounty hunt join (player)` - _Joins a bounty hunt._
 - `/bounty hunt leave (player)` - _Leaves a bounty hunt._
+- `/bounty hunt list` - _Lists active bounty hunts._
 ### notbounties.challenges
 Commands to interact with bounty challenges. This feature must be enabled in the config. [More info](https://github.com/No-Not-Jaden/NotBounties/wiki/Bounty-Challenges)
 - `/bounty challenges` - _Opens the challenges GUI._
