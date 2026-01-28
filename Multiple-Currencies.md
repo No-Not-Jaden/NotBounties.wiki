@@ -1,4 +1,4 @@
-NotBounties allows you to specify multiple currencies for players to use. Each currency can hold a different value and weight. All of the config options mentioned on this page are in the `currency` configuration section in [config.yml](https://github.com/No-Not-Jaden/NotBounties/blob/master/src/main/resources/config.yml).
+NotBounties allows you to specify multiple currencies for players to use. Each currency can hold a different value and weight. All of the config options mentioned on this page are in the `currency` configuration section in [money.yml](https://github.com/No-Not-Jaden/NotBounties/blob/master/src/main/resources/settings/money.yml).
 # Using Placeholders
 Using placeholders is the same in the `object`, but `add-commands` and `remove-commands` still need to be set. The commands need to be listed in the **same** order they are in `object`.
 ```yaml
