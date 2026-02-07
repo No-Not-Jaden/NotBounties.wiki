@@ -17,7 +17,7 @@ Add "_name" to the end of top placeholder to get the name of the player in that 
 - `%notbounties_notification%` - The player's notification mode: "EXTENDED", "SHORT", or "DISABLED"
 - `%notbounties_mode%` - The player's whitelist mode: "Whitelist" or "Blacklist". [More Info](https://github.com/No-Not-Jaden/NotBounties/wiki/Bounty-Whitelists)
 - `%notbounties_timed_bounty%` - The time until your next timed auto bounty. [More Info](https://github.com/No-Not-Jaden/NotBounties/wiki/Auto-Bounties#timed-bounties)
-- `%notbounties_challenge_time% - The time until challenges reset. [More Info](https://github.com/No-Not-Jaden/NotBounties/wiki/Bounty-Challenges)
-- `%notbounties_challenge_[x]% - The title of the player's [x] number challenge. [More Info](https://github.com/No-Not-Jaden/NotBounties/wiki/Bounty-Challenges)
+- `%notbounties_challenge_time%` - The time until challenges reset. [More Info](https://github.com/No-Not-Jaden/NotBounties/wiki/Bounty-Challenges)
+- `%notbounties_challenge_[x]%` - The title of the player's [x] number challenge. [More Info](https://github.com/No-Not-Jaden/NotBounties/wiki/Bounty-Challenges)
 - `%notbounties_current_page%` - The current page in the player's current bounty GUI.
 - `%notbounties_total_pages%` - The total page in the player's current bounty GUI.
