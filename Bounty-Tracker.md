@@ -1,7 +1,7 @@
 
 ![Bounty Tracker Picture](https://github.com/No-Not-Jaden/NotBounties/assets/62413473/58caecab-7385-4b13-967d-e8950bf8505d)
 
-The bounty tracker feature allows players to track players with bounties using a special compass. This compass will show the direction of the player with optional additional information like world, coordinates, or distance. 
+The bounty tracker feature allows players to track players with bounties using a special compass. This compass will show the direction of the player with optional additional information like world, coordinates, or distance. All settings are located in the `NotBounties/settings/display.yml` file
 # Obtaining a Tracker
 Empty trackers can be obtained by crafting them or through the command: `/bounty tracker empty`. In the default config (`give-own: false`), only admins can use this command. Empty trackers are the base component for creating a bounty tracker. 
 
