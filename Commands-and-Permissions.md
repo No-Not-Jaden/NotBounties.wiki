@@ -81,6 +81,7 @@ Commands to manage bounties.
 - `/bounty board <rank>` - _Creates a board for current bounties._ 
 - `/bounty board clear` - _Removes every bounty board._ 
 - `/bounty board remove` - _Removes a specific bounty board._ 
+- `/bounty hunt cancel (player)` - Ends a bounty hunt._ 
 - `/bounty debug` - _Returns information about the plugin._ 
 - `/bountyadmin (player) <args>` - _Runs a bounty command for the player with admin permissions. <args> is the arguments for the command. e.g. /bountyadmin Not_Jaden immunity remove_ 
 - `/bounty pause` - _Pauses the plugin's operation. No bounties can be set or claimed._
