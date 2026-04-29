@@ -7,6 +7,23 @@ If you are using *LuckPerms*, you can check the permission with this command: `/
 
 This shows that the player inherits the permission from the `*` in the `admin` group. For this specific scenario, it can be fixed using the `/lp group admin permission set notbounties.immune false` command. You will want to replace "admin" with the group name found from  the previous command. After running this command, you can run the permission check command again to see if it worked. You should now see "Result: false".
 
+You can have the same issue with these [permissions](https://github.com/No-Not-Jaden/NotBounties/blob/master/src/main/resources/plugin.yml) that are false by default:
+- notbounties.immunity.murder
+- notbounties.immunity.random
+- notbounties.immunity.timded
+- notbounties.immunity.tracked
+- notbounties.writeposter
+- notbounties.craftposter
+- notbounties.spawnposter
+- notbounties.washposter
+- notbounties.postertracking
+- notbounties.crafttracker
+- notbounties.washtracker
+- notbounties.writeemptytracker
+- notbounties.spawntracker
+
+You can view what these permissions do on the [commands](https://github.com/No-Not-Jaden/NotBounties/wiki/Commands-and-Permissions) page.
+
 # I got an error about bad YAML formatting, how do I fix it?
 This error means you've violated some rules for the yml files. Usually a long error message will be sent along with the plugin error that tells you where in the file the configuration is broken. Alternatively, you can use sites like [yamlchecker](https://yamlchecker.com/) to tell you what is wrong. Once you've fixed everything, save the file and reload the plugin.
 
