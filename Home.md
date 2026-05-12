@@ -11,6 +11,10 @@ There are many features that can be customized to make your server stand out fro
 * Have a Discord server for your Minecraft server? Set up a [Discord Webhook](https://github.com/No-Not-Jaden/NotBounties/wiki/Discord-Webhook).
 * [Customize the GUI](https://github.com/No-Not-Jaden/NotBounties/wiki/Custom-GUI). The default GUI is purposely plain to allow you to give it a glow-up. If you have Geyser and Floodgate, you can customize a [Bedrock GUI](https://github.com/No-Not-Jaden/NotBounties/wiki/Custom-Bedrock-GUI).
 * Most messages sent in chat can be changed in the [language.yml](https://github.com/No-Not-Jaden/NotBounties/blob/master/src/main/resources/language.yml) file. GUI text can be changed in the [gui.yml](https://github.com/No-Not-Jaden/NotBounties/blob/master/src/main/resources/gui.yml) file. Webhook messages can be changed in the [webhook.yml](https://github.com/No-Not-Jaden/NotBounties/blob/master/src/main/resources/webhook.yml) file. Miscellaneous text, like wanted tags and bounty poster text can be changed in the [config.yml](https://github.com/No-Not-Jaden/NotBounties/blob/master/src/main/resources/config.yml) file.
+# Proxy Setup
+1. Download the proxy version of NotBounties from [releases](https://github.com/No-Not-Jaden/NotBounties/releases). 
+2. In each of your backend servers, enable the proxy in the [NotBounties/settings/databases.yml](https://github.com/No-Not-Jaden/NotBounties/blob/master/src/main/resources/settings/databases.yml) file by setting `example-proxy.enabled` to true. If you do not want your data synced across servers, disable `database-sync`.
+3. Reload the plugin with `/bounty reload`
 
 ***
 
