@@ -62,6 +62,12 @@ Commands to whitelist players to your set bounties. This feature must be enabled
 - `/bounty whitelist reset` - _Resets your whitelisted players._ 
 - `/bounty whitelist view` - _Displays your whitelisted players in chat._ 
 - `/bounty whitelist toggle` - _Toggles between whitelist and blacklist mode if enabled._
+### notbounties.tracker.exempt
+Exempt yourself from bounty tracking. This feature has to be enabled in the [display.yml](https://github.com/No-Not-Jaden/NotBounties/blob/master/src/main/resources/settings/display.yml) file under the `tracking-exempt` section.
+- `/bounty tracker exempt <enable/disable>`
+### notbounties.sort
+Sort the players in the GUI. You can leave out the number to toggle through the sort types. 0-3 for bounty-gui and 1-4 for the rest. (this will change in the future)
+- `/bounty sort (gui-type) <#>`
 ### notbounties.admin
 Commands to manage bounties.
 - `/bounty immunity remove (player)` - _Removes purchased immunity from a player._ 
@@ -81,8 +87,9 @@ Commands to manage bounties.
 - `/bounty board <rank>` - _Creates a board for current bounties._ 
 - `/bounty board clear` - _Removes every bounty board._ 
 - `/bounty board remove` - _Removes a specific bounty board._ 
-- `/bounty hunt cancel (player)` - Ends a bounty hunt._ 
-- `/bounty debug` - _Returns information about the plugin._ 
+- `/bounty hunt cancel (player)` - _Ends a bounty hunt._ 
+- `/bounty item (custom-item)` - _Give yourself a custom item from the GUI._
+- `/bounty debug <enable/disable>` - _Returns information about the plugin._ 
 - `/bountyadmin (player) <args>` - _Runs a bounty command for the player with admin permissions. <args> is the arguments for the command. e.g. /bountyadmin Not_Jaden immunity remove_ 
 - `/bounty pause` - _Pauses the plugin's operation. No bounties can be set or claimed._
 - `/bounty unpause` - _Unpauses the plugin's operation_
@@ -90,12 +97,13 @@ Commands to manage bounties.
 
 ## Other Permissions
 
-- notbounties.immune - is immune from having bounties placed on them
-- notbounties.immunity.murder - is immune from murder bounties
-- notbounties.immunity.random - is immune from random bounties
-- notbounties.immunity.timed - is immune from timed bounties
+- notbounties.immune - is immune from having bounties placed on them (default false)
+- notbounties.immunity.murder - is immune from murder bounties (default false)
+- notbounties.immunity.random - is immune from random bounties (default false)
+- notbounties.immunity.timed - is immune from timed bounties (default false)
 - notbounties.tracker - allows players to use the bounty tracker (default true)
 - notbounties.player - all of the basic player permissions (default true)
+- notbounties.gui - use the GUI (default true)
 
 ### Bounty Item Permissions
 Setting these permissions to true override their corresponding config option. By default, all of these are false. e.g. Giving a player `notbounties.washposter` permission will allow them to wash a poster even if the `wash-poster` option is disabled in display.yml. If `wash-poster` is enabled, this permission does nothing.
