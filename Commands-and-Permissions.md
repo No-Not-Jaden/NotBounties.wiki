@@ -101,6 +101,7 @@ Commands to manage bounties.
 - notbounties.immunity.murder - is immune from murder bounties (default false)
 - notbounties.immunity.random - is immune from random bounties (default false)
 - notbounties.immunity.timed - is immune from timed bounties (default false)
+- notbounties.immunity.tracked - is immune from being tracked (default false)
 - notbounties.tracker - allows players to use the bounty tracker (default true)
 - notbounties.player - all of the basic player permissions (default true)
 - notbounties.gui - use the GUI (default true)
