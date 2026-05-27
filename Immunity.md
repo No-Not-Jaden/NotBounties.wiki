@@ -1,12 +1,16 @@
-There are 4 different types of immunity, all of them providing immunity from bounties. Permission immunity is separate from the main types of immunity. You can only choose one of the main types of immunity to be active at one time, and all commands related to immunity will be for the active immunity type. The main type of immunity can be changed in the immunity configuration section presented below. To purchase one of the main immunity types, the player must have the permission node: `notbounties.buyimmunity` (given by default).
+There are 4 different types of immunity, all of them providing immunity from bounties. Permission immunity is separate from the main types of immunity. You can only choose one of the main types of immunity to be active at one time, and all commands related to immunity will be for the active immunity type. The main type of immunity can be changed in the immunity configuration section presented below. 
 # Permission Immunity
 This immunity is from the permission node: `notbounties.immune`. You must set `permission-immunity` to true to use this.
-# Permanent Immunity
+# Immunity Types
+## Permanent Immunity
 This immunity provides you with permanent resistance to bounties being set on you. You can buy this immunity with `/bounty immunity`. The price of this immunity can be changed in the permanent-immunity configuration section below.
-# Scaling Immunity
+## Scaling Immunity
 This immunity provides you scaling resistance to bounties set under a value. The ratio of the amount of money you spend on immunity to the amount that protects you can be changed in the scaling-immunity configuration section below. For example, with a ratio set to 1, buying immunity for 1000 currency will protect you from any bounties set on you for 1000 currency or less. If the ratio changed to 0.75 and you spent the same amount of currency, then you would be protected from bounties set on you costing 750 currency or less. This immunity can be bought with `/bounty immunity (price)`.
-# Time Immunity 
+## Time Immunity 
 This immunity provides you with immunity to all bounties set on you for a limited amount of time. The time does not stop when you log off. The amount of seconds per single currency you spend can be changed in the time-immunity configuration section below. For example, with seconds set to 60, spending 1000 currency will give you 60,000 seconds of immunity (= 1,000 min = 16.67 hr). This immunity can be bought with `/bounty immunity (price)`.
+# Obtaining Immunity
+To purchase one of the main immunity types, the player must have the permission node: `notbounties.buyimmunity` (given by default).
+The player can purchase immunity with `/bounty immunity (price)`. Permanent immunity does not use the price argument.
 # Removing Immunity
 You can remove Immunity with `/bounty immunity remove`. You must have the permission node: `notbounties.removeimmunity` (given by default). 
 # Grace Period
