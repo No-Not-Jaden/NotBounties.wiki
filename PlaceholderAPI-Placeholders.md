@@ -6,7 +6,11 @@ Add "_full" to the end of the stat type to add what the stat is about.
 
 Add "_value" to the end of the stat type to get the raw value.
 
+Add "_rank" to the end of the stat type to get the player's rank.
+
 Add "_name" to the end of top placeholder to get the name of the player in that position.
+
+Add "_displayname" to the end of top placeholder to get the name of the player in that position.
 
 - `%notbounties_bounty%` - The player's current bounty.
 - `%notbounties_total%` - The total bounties on the server.
