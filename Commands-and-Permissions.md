@@ -14,6 +14,7 @@ By default, players will have the `notbounties.player` permission which grants t
 - `notbounties.stats`
 - `notbounties.gui`
 - `notbounties.poster`
+- `notbounties.hunt`
 
 This should be everything the players need to use the plugin. *Note: Some of the permissions do not do anything unless their feature is enabled in the config*
 
