@@ -53,7 +53,7 @@ another-configuration-section:
     - a
     - list
   ```
-# The bounty posters/player heads just show a question mark.
+# Player skins are not showing.
 This happens when skins aren't properly loaded by the plugin. If you are using SkinsRestorer on a proxy, you will have to install the [proxy version of NotBounties](https://github.com/No-Not-Jaden/NotBounties/wiki#proxy-setup) or disable the hook by setting `override-skinsrestorer` to true in the integrations.yml file. You can enable debug mode with `/bounty debug enable` and messages will appear in console when skins are loaded, or if they fail to load. Reloading the plugin with `/bounty reload` will refresh any unloaded skins. If you still cannot see skins, send a message in the  [Support Discord](https://discord.gg/zEsUzwYEx7).
 # The skins on the bounty posters aren't updating.
 This is intended to happen with the default config to save processing resources. Templates are saved after posters are created to be used again in the future. You can disable saving templates by setting `save-templates` to false in the config. This will generate a new image every time a poster is created. If a player changes their skin, the bounty posters will automatically update with the new skin on the next server restart.
