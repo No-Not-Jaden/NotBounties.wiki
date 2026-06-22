@@ -30,7 +30,7 @@ This error means you've violated some rules for the yml files. Usually a long er
 If you are interested in learning more about YAML Formatting, take a look here [here](https://docs.ansible.com/ansible/latest/reference_appendices/YAMLSyntax.html).
 
 Some common YAML mistakes include
-- Using special characters in strings without wrapping them in single quotes. Most of the time when you use the `%` symbol, it is part of a placeholder which needs to be wrapped in single quotes like: `'%notbounties_amouint%'`
+- Using special characters in strings without wrapping them in single quotes. Most of the time when you use the `%` symbol, it is part of a placeholder which needs to be wrapped in single quotes like: `'%notbounties_bounty%'`
 - Using tab instead of spaces
 - Having incorrect number of spaces before keys
 - Using lists wrong. 
