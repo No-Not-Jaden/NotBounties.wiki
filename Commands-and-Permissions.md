@@ -111,6 +111,7 @@ Commands to manage bounties.
 - notbounties.tracker - allows players to use the bounty tracker (default true)
 - notbounties.player - all of the basic player permissions (default true)
 - notbounties.gui - use the GUI (default true)
+- notbounties.claim - claim bounties
 
 ### Bounty Item Permissions
 - notbounties.spawntracker - Allows the use of the admin command to spawn a tracker.
