@@ -12,6 +12,8 @@ By default, players will have the `notbounties.player` permission which grants t
 - `notbounties.basic`
 - `notbounties.challenges`
 - `notbounties.stats`
+- `notbounties.claim`
+- `notbounties.sort`
 - `notbounties.gui`
 - `notbounties.poster`
 - `notbounties.hunt`
