@@ -2,6 +2,7 @@ There are 4 different types of immunity, all of them providing immunity from bou
 # Permission Immunity
 This immunity is from the permission node: `notbounties.immune`. You must set `permission-immunity` to true to use this.
 # Immunity Types
+You can select one of these immunity types and configure them in the immunity.yml file.
 ## Permanent Immunity
 This immunity provides you with permanent resistance to bounties being set on you. You can buy this immunity with `/bounty immunity`. The price of this immunity can be changed in the permanent-immunity configuration section below.
 ## Scaling Immunity
