@@ -59,3 +59,14 @@ This happens when skins aren't properly loaded by the plugin. If you are using S
 This is intended to happen with the default config to save processing resources. Templates are saved after posters are created to be used again in the future. You can disable saving templates by setting `save-templates` to false in the config. This will generate a new image every time a poster is created. If a player changes their skin, the bounty posters will automatically update with the new skin on the next server restart.
 # I don't want claiming a bounty to remove the whole bounty.
 You can change the ratio that is claimed or given to another player with [Trickle Bounties](https://github.com/No-Not-Jaden/NotBounties/wiki/Trickle-Bounties)
+# I don't want the extended bounty broadcast message.
+To remove the large message sent when a player sets a bounty, open the language.yml file, find the `extended-bounty-broadcast`, and set it to an empty list:
+```yaml
+extended-bounty-broadcast: []
+```
+Then, enter the following commands as an admin:
+```
+/bounty setdefaultbroadcast SHORT
+/bounty reload
+```
+The extended message should no longer show to anyone.
